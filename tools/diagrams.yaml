@@ -2014,3 +2014,56 @@ diagrams:
         나만의 전략'
       color: amber
     note: 이 책은 투자 권유가 아닙니다 · 투자 판단과 책임은 독자에게 있습니다
+
+  # ---------- 책 소개 4컷 (README) ----------
+  - file: intro-comic.png
+    style: fun
+    kicker: VOL.3 · 실전 퀀트 투자
+    layout: comic
+    columns: 2
+    title: '"촉" 대신 *규칙*으로 — 이 책 4컷 미리 보기'
+    subtitle: 뉴스 보고 샀다가 물린 개미의 퀀트 입문기 (가상의 이야기)
+    panels:
+    - color: red
+      sfx: 물렸다…
+      scene: 🐣 📰 📉
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 뉴스에서 좋다길래 샀는데… 사자마자 떨어졌어요 😭
+      - who: 🦊
+        side: right
+        text: 기분 말고, 누가 해도 똑같은 규칙을 만들어 봐.
+      caption: 01장 · 퀀트는 숫자와 규칙으로 투자합니다
+    - color: indigo
+      scene: 🐍 🗃️ 🧪
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 파이썬으로 데이터를 모으고, 싼 주식·오르는 주식 규칙을 짰어요!
+      - who: 🦊
+        side: right
+        text: 그 규칙을 과거 데이터로 시험하는 게 백테스트야.
+      caption: 02~04장 · 데이터, 팩터, 전략
+    - color: amber
+      sfx: 수상해!
+      scene: 🔮 📈 🤨
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 샤프지수가 18.6이 나왔어요! 대박 전략인가요?
+      - who: 🦊
+        side: right
+        text: 미래 정보를 몰래 썼네. 제대로 고치면 0.59야.
+      caption: 05장 · 백테스트 함정 (책 예제의 실제 실행 결과)
+    - color: emerald
+      scene: 🛡️ ⚖️ 🤖
+      bubbles:
+      - who: 🦊
+        side: left
+        text: 버틸 수 있는 손실 한도부터 정하고, 비중을 관리해.
+      - who: 🐣
+        side: right
+        text: 그다음에 자동매매랑 AI 퀀트까지!
+      caption: 06~09장 · 리스크 관리, 자동매매, AI 퀀트
+    note: 예제는 가상 데이터를 쓴 학습용입니다 — 투자 권유가 아니며 과거 성과는 미래를 보장하지 않습니다

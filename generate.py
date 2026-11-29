@@ -126,6 +126,8 @@ def build_readme(data: dict) -> str:
     if (ROOT / "assets" / "cover.png").exists():  # 표지 (tools/build_cover.py 로 생성)
         out += [f"![{b['title']} 표지](./assets/cover.png)", ""]
     out += [f"**{b.get('subtitle', '')}**", "", b.get("description", "").strip(), ""]
+    if (ROOT / "assets" / "intro-comic.png").exists():  # 책 소개 4컷 만화 (tools/diagrams.yaml → build_diagrams.py)
+        out += ["## 4컷으로 미리 보기", "", f"![{b['title']} 4컷 미리 보기](./assets/intro-comic.png)", ""]
     if b.get("audience"):
         out += ["## 이런 분께 추천합니다", ""]
         out += [f"- {a.strip()}" for a in str(b["audience"]).split(",")] + [""]
