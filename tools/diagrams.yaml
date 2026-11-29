@@ -2067,3 +2067,239 @@ diagrams:
         text: 그다음에 자동매매랑 AI 퀀트까지!
       caption: 06~09장 · 리스크 관리, 자동매매, AI 퀀트
     note: 예제는 가상 데이터를 쓴 학습용입니다 — 투자 권유가 아니며 과거 성과는 미래를 보장하지 않습니다
+
+  # ---------- 공감 예시 만화 (2026-11) ----------
+
+  - file: p03-2-comic-sale.png
+    kicker: 03-2 · 가치 팩터
+    layout: comic
+    columns: 2
+    title: '떨이 세일의 *진짜 이유* — 가치 팩터 4컷'
+    subtitle: 싸다고 다 좋은 물건일까? (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 🐣 🏷️ 🛒
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 마트에서 수박이 반값이길래 3통 샀어요! 싼 게 최고죠!
+      - who: 🦊
+        side: right
+        text: 왜 반값인지 봤어? 주식도 똑같아.
+      caption: PBR이 낮다 = 장부 가치보다 싸게 거래된다
+    - color: red
+      sfx: 앗…
+      scene: 🍉 😖 🗑️
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 집에 와서 잘랐더니 속이 다 물러 있어요…
+      - who: 🦊
+        side: right
+        text: 그게 가치 함정이야. 싼 데는 이유가 있을 수 있어.
+      caption: 사업이 망가져서 싼 주식도 있다
+    - color: amber
+      scene: 🔍 🍉 ✅
+      bubbles:
+      - who: 🦊
+        side: left
+        text: 그래서 싼 것 중에 속이 꽉 찬 걸 고르지. 퀄리티 지표를 함께 봐.
+      - who: 🐣
+        side: right
+        text: 싸면서 돈도 잘 버는 회사!
+      caption: 가치 + 퀄리티 (03-4, 03-6)
+    - color: emerald
+      sfx: 인내!
+      scene: 🐢 📅 📊
+      bubbles:
+      - who: 🦊
+        side: left
+        text: 그리고 가상 데이터에서도 이긴 달은 54.7%뿐이었어. 거의 절반은 졌지.
+      - who: 🐣
+        side: right
+        text: 혼자 쓰면 버티기 힘들겠네요. 다른 팩터랑 섞을게요!
+      caption: 가치 팩터는 오래 부진할 수 있다
+    note: 낮은 PBR은 '싸다'는 뜻이지 '좋다'는 뜻이 아닙니다 — 이유를 함께 확인하세요
+
+  - file: p03-3-chat-hot.png
+    kicker: 03-3 · 모멘텀 팩터
+    layout: chat
+    title: 맛집 줄은 *왜* 계속 길까?
+    subtitle: 모멘텀을 일상으로 이해하기 (가상의 대화)
+    chat_title: 💬 퀀트 스터디방
+    messages:
+    - name: 개미 하늘
+      avatar: 🐣
+      text: 요즘 뜨는 빵집, 한 달째 줄이 계속 길어요. 오늘도 줄 섰어요 🥐
+    - name: 선배 도윤
+      avatar: 🦊
+      text: 그게 모멘텀이랑 비슷해. 인기가 붙으면 한동안 이어지는 경향.
+      side: right
+    - name: 개미 하늘
+      avatar: 🐣
+      text: 그럼 어제 제일 많이 오른 주식을 사면 되겠네요!
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '아니, *최근 1개월은 빼고* 12개월을 봐. 너무 최근 급등은 금방 되돌아오는 경우가 많아.'
+      side: right
+    - name: 개미 하늘
+      avatar: 🐣
+      text: 근데 매달 순위가 바뀌면 매매를 엄청 하겠네요?
+    - name: 선배 도윤
+      avatar: 🦊
+      text: 맞아, 회전율이 높아서 *거래비용*을 꼭 넣고 계산해야 해. 그리고 유행이 갑자기 끝나는 날도 있어.
+      side: right
+    note: 모멘텀은 '이어지는 경향'이지 약속이 아닙니다 — 급반전(모멘텀 붕괴)을 대비하세요
+
+  - file: p03-4-comic-mix.png
+    kicker: 03-4 · 퀄리티 팩터
+    layout: comic
+    columns: 2
+    title: '좋은 재료를 *다 섞으면* 맛있을까? — 퀄리티 4컷'
+    subtitle: 지표 조합의 함정 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 🐣 🍳 🧂
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 몸에 좋다는 재료를 다 넣고 주스를 만들었어요! 케일, 마늘, 생강, 식초…
+      - who: 🦊
+        side: right
+        text: 맛은 어때?
+      caption: 좋은 것 + 좋은 것 = 더 좋은 것?
+    - color: red
+      sfx: 우웩!
+      scene: 🥤 😵 💦
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 이상해요… 맛있는 재료 맛이 다 묻혔어요.
+      - who: 🦊
+        side: right
+        text: 퀄리티 팩터도 그랬어. 효과 있는 ROE에 효과 없는 부채비율을 같은 무게로 섞었거든.
+      caption: 가상 데이터 결과 연 0.8% — 거의 효과 없음
+    - color: amber
+      scene: 🧪 🔬 📋
+      bubbles:
+      - who: 🦊
+        side: left
+        text: 재료마다 따로 맛을 보듯, 지표마다 효과를 따로 확인해.
+      - who: 🐣
+        side: right
+        text: ROE 따로, 부채비율 따로 시험해 볼게요!
+      caption: 각 지표의 효과를 따로 검증
+    - color: emerald
+      sfx: 맛있다!
+      scene: 🍹 😋 ✅
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 효과 있는 것만 남기고, 왜 섞었는지 정의를 문서로 남겼어요.
+      - who: 🦊
+        side: right
+        text: 그래야 나중에 결과가 바뀌어도 이유를 찾을 수 있지.
+      caption: 퀄리티의 정의를 기록
+    note: 지표를 많이 섞는다고 좋아지지 않습니다 — 각각 확인한 뒤 조합하세요
+
+  - file: p04-2-comic-rubber.png
+    kicker: 04-2 · 평균회귀
+    layout: comic
+    columns: 2
+    title: '고무줄은 *늘 돌아올까*? — 평균회귀 4컷'
+    subtitle: 떨어졌으니 오르겠지? (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 🐣 🪀 📉
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 평소보다 많이 떨어졌어요. 고무줄처럼 다시 올라오겠죠? 지금 살래요!
+      - who: 🦊
+        side: right
+        text: 평균이 그대로일 때는 그럴 수 있지.
+      caption: 평균에서 멀어지면 돌아온다는 가정
+    - color: amber
+      scene: 📈 🏃 😮
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 근데 가상 종목 B는 그냥 들고 있었으면 +21.7%인데, 규칙대로 하면 −1.7%예요.
+      - who: 🦊
+        side: right
+        text: 꾸준히 오르는 종목이라 떨어질 때만 사고 금방 팔았거든.
+      caption: 추세가 있으면 평균회귀가 불리
+    - color: red
+      sfx: 뚝!
+      scene: 🪢 💥 😱
+      bubbles:
+      - who: 🦊
+        side: left
+        text: 더 무서운 건 평균 자체가 내려앉을 때야. 고무줄이 끊어진 거지.
+      - who: 🐣
+        side: right
+        text: 떨어질 때마다 더 사면… 손실이 계속 커지겠네요.
+      caption: 추세가 바뀌면 물을 타게 된다
+    - color: emerald
+      sfx: 원칙!
+      scene: 📏 🛑 ✅
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 언제 사고, 언제 팔고, 언제 포기할지 미리 정할게요.
+      - who: 🦊
+        side: right
+        text: 그리고 두 종목의 차이처럼 평균이 유지되는 곳에서 써 봐. (04-3)
+      caption: 손절 규칙과 쓰는 곳을 함께
+    note: 평균회귀는 '평균이 유지될 때'만 통합니다 — 평균이 바뀌는 신호를 함께 보세요
+
+  - file: p06-2-comic-garden.png
+    kicker: 06-2 · 리밸런싱
+    layout: comic
+    columns: 2
+    title: '정원은 *가지치기*가 필요해 — 리밸런싱 4컷'
+    subtitle: 내버려 둔 60/40 포트폴리오 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 🐣 🌱 🌿
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 주식 60, 채권 40으로 예쁘게 심었어요. 이제 그냥 두면 되죠?
+      - who: 🦊
+        side: right
+        text: 잘 자라는 쪽이 정원을 다 덮을 수도 있어.
+      caption: 처음 계획 — 주식 60%, 채권 40%
+    - color: red
+      sfx: 무성!
+      scene: 🌳 🌳 🌱
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 가상 데이터로 몇 년 내버려 뒀더니 주식이 78%가 됐어요. 수익도 제일 높고요!
+      - who: 🦊
+        side: right
+        text: 대신 MDD가 −19.1%로 커졌지. 처음 계획한 정원이 아니야.
+      caption: 리밸런싱 안 함 — 다른 포트폴리오가 됨
+    - color: amber
+      scene: ✂️ ⚖️ 📅
+      bubbles:
+      - who: 🦊
+        side: left
+        text: 정해진 날 자르는 방법도 있고, 너무 자랐을 때만 자르는 방법도 있어.
+      - who: 🐣
+        side: right
+        text: ±5%p 벗어날 때만 하는 밴드 방식이 매매가 제일 적었어요!
+      caption: 정기 vs 밴드
+    - color: emerald
+      sfx: 단정!
+      scene: 🐣 🌿 😌
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 리밸런싱은 수익을 늘리려는 게 아니라 위험을 계획대로 지키는 거군요.
+      - who: 🦊
+        side: right
+        text: 그래야 하락장에서도 버틸 수 있지.
+      caption: 목적은 위험 유지
+    note: 리밸런싱의 목적은 수익을 높이는 것이 아니라 처음 정한 위험 수준을 지키는 것입니다
