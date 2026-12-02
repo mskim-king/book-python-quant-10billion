@@ -2303,3 +2303,217 @@ diagrams:
         text: 그래야 하락장에서도 버틸 수 있지.
       caption: 목적은 위험 유지
     note: 리밸런싱의 목적은 수익을 높이는 것이 아니라 처음 정한 위험 수준을 지키는 것입니다
+
+  # ---------- 공감 예시 만화 (2026-11) ----------
+
+  - file: p04-1-chat-umbrella.png
+    kicker: 04-1 · 추세추종
+    layout: chat
+    title: '비 오기 시작하면 *우산*부터'
+    subtitle: 추세추종을 날씨로 이해하기 (가상의 대화)
+    chat_title: 💬 퀀트 스터디방
+    messages:
+    - name: 개미 하늘
+      avatar: 🐣
+      text: '추세추종은 "오르는 걸 사고 내리는 걸 판다"래요. 너무 늦게 타는 거 아니에요? 🤔'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '맞아, 늦게 타고 일찍 내려. 대신 *큰 비를 피하는 우산* 같은 거야.'
+      side: right
+    - name: 개미 하늘
+      avatar: 🐣
+      text: '가상 종목 C는 그냥 들고 있었으면 −81.9%인데, 이동평균 교차는 −8.8%였어요!'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: 'MDD도 −85.2%에서 −22.9%로 줄었지. 전체 기간의 18.8%만 보유했으니까.'
+      side: right
+    - name: 개미 하늘
+      avatar: 🐣
+      text: '그럼 늘 이 방법이 좋은 거네요?'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '아니, 꾸준히 오르는 장에선 덜 벌고, 오락가락 장에선 *자주 젖어*. 결과 하나로 일반화하면 안 돼.'
+      side: right
+    note: 추세추종의 진짜 가치는 큰 하락을 피하는 것 — 상승·하락·횡보 구간을 나눠 확인하세요
+
+  - file: p04-3-comic-twins.png
+    kicker: 04-3 · 페어 트레이딩
+    layout: comic
+    columns: 2
+    title: '쌍둥이 *카페*의 가격 차이 — 페어 4컷'
+    subtitle: 함께 움직이는 둘 사이가 벌어지면? (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: ☕ ☕ 📏
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '길 건너 마주 보는 두 카페는 커피값이 늘 비슷하게 오르내려요.'
+      - who: 🦊
+        side: right
+        text: '그 차이를 스프레드라고 해. 페어 트레이딩은 그 차이에 거는 거야.'
+      caption: 함께 움직이는 두 가게
+    - color: amber
+      scene: 📈 📉 ↔️
+      sfx: 벌어졌다!
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '한쪽만 갑자기 비싸졌어요! 차이가 평소보다 2배 넘게 벌어졌네요.'
+      - who: 🦊
+        side: right
+        text: 'z-점수가 ±2를 넘으면 비싼 쪽을 팔고 싼 쪽을 사. 차이가 줄면 정리하고.'
+      caption: 차이가 크게 벌어지면
+    - color: teal
+      scene: ⏳ 🔁 📐
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '가상 데이터에선 벌어진 차이가 절반으로 줄기까지 평균 17.2일이었어요.'
+      - who: 🦊
+        side: right
+        text: '반감기가 너무 길면 돈이 오래 묶여. 그것도 봐야 해.'
+      caption: 얼마나 빨리 돌아오나
+    - color: red
+      scene: 🏗️ 💔 🛑
+      sfx: 주의!
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '그런데 한 카페가 빵집으로 업종을 바꾸면요?'
+      - who: 🦊
+        side: right
+        text: '더는 함께 움직이지 않으니 손절이야. 스프레드가 ±4를 넘으면 정리하는 규칙을 두지.'
+      caption: 관계가 끊어지면 손절
+    note: 헤지비율은 학습 구간에서만 추정하고, 검증 구간에서 다시 확인하세요
+
+  - file: p04-4-comic-lunchbox.png
+    kicker: 04-4 · 자산배분 전략
+    layout: comic
+    columns: 2
+    title: '도시락 *반찬 고르기* — 자산배분 4컷'
+    subtitle: 한 가지만 담으면 맛있지만 탈이 날 수도 (가상의 이야기)
+    panels:
+    - color: red
+      scene: 🐣 🍖 😋
+      sfx: 올인!
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '제일 맛있는 고기 반찬만 가득 담았어요! 가상 데이터로도 주식 100%가 수익 17.1%로 최고예요.'
+      - who: 🦊
+        side: right
+        text: '대신 체할 때도 크지. MDD −25.2%야.'
+      caption: 주식 100%
+    - color: indigo
+      scene: 🍖 🥦 🍱
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '고기 60, 채소 40으로 담아 봐. 수익은 9.9%로 줄지만 변동성 10.4%, MDD −17.4%로 편안해져.'
+      - who: 🐣
+        side: right
+        text: '덜 짜릿하지만 끝까지 먹을 수 있겠어요.'
+      caption: 60/40
+    - color: teal
+      scene: 🥩 🥬 ↕️
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '왜 섞으면 덜 흔들려요?'
+      - who: 🦊
+        side: right
+        text: '가상 데이터에서 주식과 채권 상관계수가 −0.21이야. 한쪽이 흔들릴 때 다른 쪽이 덜 흔들리거든.'
+      caption: 서로 다르게 움직일 때 효과
+    - color: emerald
+      scene: 📏 😌 ✅
+      sfx: 정답!
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '그럼 최선의 비율은 뭐예요?'
+      - who: 🦊
+        side: right
+        text: '정답은 없어. 내가 견딜 수 있는 낙폭을 먼저 정하고 거기에 맞춰.'
+      caption: 내가 견딜 낙폭부터
+    note: 어떤 배분이 최선인지는 내가 견딜 수 있는 최대 낙폭에 따라 다릅니다
+
+  - file: p05-1-chat-receipt.png
+    kicker: 05-1 · 간단한 백테스트 엔진
+    layout: chat
+    title: '백테스트에도 *영수증*이 있어요'
+    subtitle: 신호·하루 늦게·비용 — 정직한 엔진의 세 가지 (가상의 대화)
+    chat_title: 💬 퀀트 스터디방
+    messages:
+    - name: 개미 하늘
+      avatar: 🐣
+      text: '제 전략 백테스트 해 봤는데요, 수수료는 귀찮아서 뺐어요. 어차피 몇 번 안 사요 😅'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '몇 번인지 세어 봤어? 가상 예제는 *연간 회전율 5.3배*였어. 1년에 비중을 다섯 번 넘게 갈아엎은 셈이야.'
+      side: right
+    - name: 개미 하늘
+      avatar: 🐣
+      text: '헉, 그럼 15bp 비용을 넣으면…?'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: 'CAGR이 −9.9%에서 −10.6%로 더 나빠졌지. 비용은 매번 내는 *영수증*이야.'
+      side: right
+    - name: 개미 하늘
+      avatar: 🐣
+      text: '그리고 오늘 종가로 만든 신호는 내일부터 적용하는 거죠?'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '맞아, shift(1). 그리고 결과 옆에 *매수 후 보유*를 꼭 같이 놓고 비교해.'
+      side: right
+    note: 좋은 엔진은 좋은 결과를 보여 주는 엔진이 아니라 정직한 결과를 보여 주는 엔진입니다
+
+  - file: p08-3-comic-recipe.png
+    kicker: 08-3 · 머신러닝 팩터
+    layout: comic
+    columns: 2
+    title: 'AI 셰프의 *양념 비율* — 머신러닝 팩터 4컷'
+    subtitle: 같은 재료, 비율만 똑똑하게? (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 🐣 🧂 🍲
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '03장에선 가치·모멘텀·퀄리티·저변동성을 같은 양으로 섞었잖아요.'
+      - who: 🦊
+        side: right
+        text: '머신러닝은 과거 데이터를 보고 양념마다 비율을 정해 줘.'
+      caption: 같은 무게로 섞던 양념
+    - color: amber
+      scene: 🤖 ⚖️ 📋
+      bubbles:
+      - who: 🤖
+        side: left
+        text: '저변동성 0.40, 모멘텀 0.34, 가치 0.19, 퀄리티 0.06으로 하겠습니다.'
+      - who: 🐣
+        side: right
+        text: '03장에서 효과가 컸던 양념에 많이 줬네요!'
+      caption: 모델이 정한 비율
+    - color: teal
+      scene: 📅 🍽️ 🤔
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '검증 35개월 동안 월평균 차이가 0.43%로, 단순 평균 0.06%보다 컸어요!'
+      - who: 🦊
+        side: right
+        text: '근데 플러스인 달은 둘 다 49%야. 꾸준함은 같았지.'
+      caption: 맛 평가는 처음 먹는 손님에게
+    - color: emerald
+      scene: 🧪 📏 ✅
+      sfx: 냉정!
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '35개월이면 짧은 편이네요. 보수적으로 볼게요.'
+      - who: 🦊
+        side: right
+        text: '복잡할수록 과최적화 위험이 커. 단순 평균보다 확실히 나을 때만 써.'
+      caption: 단순한 기준선과 비교
+    note: 학습 데이터는 항상 예측 시점 이전 — 단순한 기준선보다 확실히 나을 때만 복잡한 모델을 쓰세요
