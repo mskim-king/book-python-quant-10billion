@@ -21,11 +21,11 @@
 | 데이터 | 1차(공식) 소스 | 파이썬에서 쓰는 방법 | 주의할 점 |
 |---|---|---|---|
 | 국내 주가·거래량 | 한국거래소 정보데이터시스템 (data.krx.co.kr) | `pykrx`, `FinanceDataReader` | 일부 기능은 KRX 회원 로그인 필요(라이브러리 문서 확인) |
-| 국내 재무제표·공시 | 금융감독원 OpenDART (opendart.fss.or.kr) | OpenDART API(무료 인증키), `OpenDartReader` | 회계기간이 아니라 **공시 접수일** 기준으로 써야 함 (02-3) |
+| 국내 재무제표·공시 | 금융감독원 **OpenDART** (opendart.fss.or.kr) | **OpenDART** API(무료 인증키), `OpenDartReader` | 회계기간이 아니라 **공시 접수일** 기준으로 써야 함 (02-3) |
 | 공공 금융 데이터 | 공공데이터포털 (data.go.kr) 금융위원회 시세 API | REST API | 하루 지연 데이터, 호출 한도 |
-| 금리·환율·경제지표 | 한국은행 경제통계시스템 ECOS | ECOS Open API | 지표마다 발표 주기가 다름 |
+| 금리·환율·경제지표 | 한국은행 경제통계시스템 **ECOS** | **ECOS** Open API | 지표마다 발표 주기가 다름 |
 | 해외 주가 | 거래소·데이터 업체 | `yfinance`(비공식) | 비공식 수집 도구, 상업적 이용 조건 확인 |
-| 해외 경제지표 | 미국 세인트루이스 연준 FRED | FRED API | 사후 수정(revision)되는 지표가 있음 |
+| 해외 경제지표 | 미국 세인트루이스 연준 **FRED** | **FRED** API | 사후 수정(revision)되는 지표가 있음 |
 
 ## 소스를 고르는 기준
 
