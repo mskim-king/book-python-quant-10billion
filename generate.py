@@ -239,6 +239,11 @@ def main() -> None:
     if not args.check:
         public = sum(is_public(s, bool(data['book'].get('show_drafts'))) for s in statuses.values())
         print(f"[갱신] TOC.md(공개 페이지 {public}개), README.md, _관리/진행현황.md")
+    # 시리즈 교차 링크 (crosslinks.yaml → '📚 시리즈 함께 보기' 상자 자동 갱신·점검)
+    xl = ROOT / "tools" / "crosslinks.py"
+    if xl.exists():
+        import subprocess, sys
+        subprocess.run([sys.executable, str(xl)] + (["--check"] if args.check else []), check=False)
 
 
 if __name__ == "__main__":

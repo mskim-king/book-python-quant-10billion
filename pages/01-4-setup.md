@@ -84,11 +84,13 @@ python code/01_returns.py
 | `ModuleNotFoundError: pandas` | 가상환경을 켰는지 확인 후 `pip install pandas` |
 | 오류 메시지를 모르겠음 | 오류 메시지 전체를 복사해 AI에게 물어보기 (『AI 300% 활용법』 05-4 참고) |
 
+<!-- crosslinks:start -->
 [[TIP("📚 시리즈 함께 보기")]]
 
 - 『AI 300% 활용법』 [05-4. 코딩 AI](https://wikidocs.net/496196) — 막힐 때 AI에게 오류를 물어보는 법
 
 [[/TIP]]
+<!-- crosslinks:end -->
 
 ## 실무 체크포인트
 
