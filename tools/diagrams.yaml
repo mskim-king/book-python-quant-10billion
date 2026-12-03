@@ -10,11 +10,11 @@ diagrams:
     kicker: CHAPTER 01 · 퀀트 기초
     layout: flow
     title: 퀀트 투자는 *규칙*으로 투자합니다
-    subtitle: 감이 아니라 데이터로 규칙을 만들고, 검증하고, 지킵니다
+    subtitle: 감이 아니라 *데이터로 규칙을 만들고*, 검증하고, 지킵니다
     steps:
       - { icon: "🗃️", title: 데이터, desc: "주가·재무·거시\n데이터 수집·정제", color: blue }
-      - { icon: "💡", title: 아이디어, desc: "\"싼 주식이 오른다\"\n같은 가설 세우기", color: amber }
-      - { icon: "📐", title: 규칙화, desc: "가설을 사고파는\n명확한 규칙으로", color: violet }
+      - { icon: "💡", title: 아이디어, desc: "\"싼 주식이 오른다\"\n같은 *가설 세우기*", color: amber }
+      - { icon: "📐", title: 규칙화, desc: "가설을 사고파는\n*명확한 규칙으로*", color: violet }
       - { icon: "🧪", title: 백테스트, desc: "과거 데이터로\n규칙의 성과 검증", color: teal }
       - { icon: "🚀", title: 실행·점검, desc: "규칙대로 매매하고\n성과를 계속 점검", color: emerald }
     note: "백테스트 결과가 좋아도 미래 수익을 보장하지 않습니다 — 편향과 과최적화에 주의하세요"
@@ -23,11 +23,11 @@ diagrams:
     kicker: CHAPTER 02 · 데이터 수집·정제
     layout: flow
     title: 데이터 *파이프라인*
-    subtitle: 좋은 전략은 깨끗한 데이터에서 시작합니다
+    subtitle: 좋은 전략은 *깨끗한 데이터*에서 시작합니다
     steps:
       - { icon: "🌐", title: 수집, desc: "주가·재무제표·\n지수 데이터", color: blue }
-      - { icon: "🧹", title: 정제, desc: "결측치·이상치\n수정주가 반영", color: amber }
-      - { icon: "🪦", title: 생존편향 제거, desc: "상장폐지 종목\n포함하기", color: red }
+      - { icon: "🧹", title: 정제, desc: "결측치·이상치\n*수정주가 반영*", color: amber }
+      - { icon: "🪦", title: 생존편향 제거, desc: "*상장폐지 종목*\n포함하기", color: red }
       - { icon: "🗄️", title: 저장, desc: "CSV·Parquet·DB로\n재사용 가능하게", color: emerald }
 
   - file: ch03-factors.png
@@ -35,11 +35,11 @@ diagrams:
     layout: cards
     columns: 4
     title: 대표적인 *4가지 팩터*
-    subtitle: 팩터 = 주식의 수익률 차이를 설명하는 공통 특성
+    subtitle: 팩터 = 주식의 수익률 차이를 설명하는 *공통 특성*
     cards:
-      - { icon: "🏷️", title: 가치, desc: "싸게 거래되는 주식\n\nPER · PBR 낮음", color: blue }
-      - { icon: "🚄", title: 모멘텀, desc: "최근 많이 오른 주식\n\n12개월 수익률 높음", color: orange }
-      - { icon: "💎", title: 퀄리티, desc: "돈을 잘 버는 회사\n\nROE 높고 부채 적음", color: violet }
+      - { icon: "🏷️", title: 가치, desc: "싸게 거래되는 주식\n\n*PER · PBR 낮음*", color: blue }
+      - { icon: "🚄", title: 모멘텀, desc: "최근 많이 오른 주식\n\n*12개월 수익률 높음*", color: orange }
+      - { icon: "💎", title: 퀄리티, desc: "돈을 잘 버는 회사\n\n*ROE 높고 부채 적음*", color: violet }
       - { icon: "🛡️", title: 저변동성, desc: "덜 흔들리는 주식\n\n변동성 낮음", color: emerald }
     note: "여러 팩터를 섞으면(멀티팩터) 한 팩터가 부진한 시기를 버티기 쉽습니다"
 
@@ -50,7 +50,7 @@ diagrams:
     x_axis: [추세가 이어진다에 베팅, 되돌아온다에 베팅]
     y_axis: [한 자산의 가격, 여러 자산 사이]
     cells:
-      - { icon: "📈", title: 추세추종, desc: "오르는 것은 계속 오른다", color: blue }
+      - { icon: "📈", title: 추세추종, desc: "*오르는 것은 계속 오른다*", color: blue }
       - { icon: "🔁", title: 평균회귀, desc: "많이 벗어나면 평균으로 돌아온다", color: amber }
       - { icon: "🧺", title: 자산배분·로테이션, desc: "여러 자산 중 강한 쪽으로 옮겨 담는다", color: emerald }
       - { icon: "⚖️", title: 페어 트레이딩, desc: "닮은 두 종목의 벌어진 차이가 좁혀진다", color: violet }
@@ -60,11 +60,11 @@ diagrams:
     layout: cards
     columns: 2
     title: 백테스트를 *속이는* 4가지 함정
-    subtitle: 결과가 너무 좋으면 먼저 의심하세요
+    subtitle: '*결과가 너무 좋으면* 먼저 의심하세요'
     cards:
-      - { icon: "🪦", title: 생존편향, desc: "지금 살아남은 종목만으로 테스트\n→ 망한 회사가 빠져 수익률 과대평가", color: red }
-      - { icon: "🔮", title: 미래참조편향, desc: "그 시점엔 몰랐던 정보를 사용\n→ 예: 3월 발표 실적을 1월 매매에 사용", color: violet }
-      - { icon: "💸", title: 비용 무시, desc: "수수료·세금·슬리피지 미반영\n→ 회전율 높은 전략일수록 큰 차이", color: amber }
+      - { icon: "🪦", title: 생존편향, desc: "지금 살아남은 종목만으로 테스트\n→ *망한 회사가 빠져* 수익률 과대평가", color: red }
+      - { icon: "🔮", title: 미래참조편향, desc: "*그 시점엔 몰랐던 정보*를 사용\n→ 예: 3월 발표 실적을 1월 매매에 사용", color: violet }
+      - { icon: "💸", title: 비용 무시, desc: "수수료·세금·슬리피지 미반영\n→ *회전율 높은 전략*일수록 큰 차이", color: amber }
       - { icon: "🎯", title: 과최적화, desc: "과거에 꼭 맞게 조건을 계속 조정\n→ 새로운 데이터에서는 실패", color: blue }
 
   - file: ch06-risk.png
@@ -72,19 +72,19 @@ diagrams:
     layout: stack
     title: 오래 살아남는 *리스크 관리*
     layers:
-      - { icon: "⚖️", title: 비중 결정, desc: "동일 비중 · 변동성 역가중 · 최적화로 종목별 투자 비율 정하기", color: blue }
-      - { icon: "🔄", title: 리밸런싱, desc: "정해진 주기·기준에 따라 원래 비중으로 되돌리기", color: teal }
-      - { icon: "📉", title: 낙폭 관리, desc: "최대낙폭(MDD) 한도와 포지션 크기 조절로 큰 손실 막기", color: red }
-    note: "수익률보다 먼저 '얼마까지 잃어도 버틸 수 있는가'를 정하세요"
+      - { icon: "⚖️", title: 비중 결정, desc: "동일 비중 · 변동성 역가중 · 최적화로 *종목별 투자 비율* 정하기", color: blue }
+      - { icon: "🔄", title: 리밸런싱, desc: "정해진 주기·기준에 따라 *원래 비중으로 되돌리기*", color: teal }
+      - { icon: "📉", title: 낙폭 관리, desc: "*최대낙폭(MDD) 한도*와 포지션 크기 조절로 큰 손실 막기", color: red }
+    note: "수익률보다 먼저 '*얼마까지 잃어도 버틸 수 있는가*'를 정하세요"
 
   - file: ch07-auto-trading.png
     kicker: CHAPTER 07 · 자동매매
     layout: flow
     title: 자동매매 *운영 흐름*
     steps:
-      - { icon: "⏰", title: 스케줄, desc: "정해진 시각에\n프로그램 실행", color: blue }
-      - { icon: "🧮", title: 신호 계산, desc: "최신 데이터로\n매수·매도 대상 결정", color: violet }
-      - { icon: "🧾", title: 주문, desc: "증권사 API로\n주문 전송", color: amber }
+      - { icon: "⏰", title: 스케줄, desc: "*정해진 시각*에\n프로그램 실행", color: blue }
+      - { icon: "🧮", title: 신호 계산, desc: "최신 데이터로\n*매수·매도 대상 결정*", color: violet }
+      - { icon: "🧾", title: 주문, desc: "*증권사 API*로\n주문 전송", color: amber }
       - { icon: "📟", title: 모니터링, desc: "체결·오류 확인,\n이상 시 알림·중지", color: red }
     note: "처음에는 모의투자 계좌와 소액으로 충분히 시험하세요"
 
@@ -94,16 +94,16 @@ diagrams:
     columns: 3
     title: 퀀트에 *AI*를 쓰는 세 가지 방법
     cards:
-      - { icon: "💬", title: 코드 도우미, desc: "프롬프트로 전략 아이디어를\n파이썬 코드로 바꾸기", color: blue }
-      - { icon: "📰", title: 텍스트 분석, desc: "뉴스·공시를 LLM으로\n요약·감성 점수화", color: violet }
-      - { icon: "🤖", title: 머신러닝 팩터, desc: "여러 지표를 학습해\n수익률 예측 점수 만들기", color: emerald }
-    note: "AI가 만든 코드와 신호도 반드시 백테스트로 검증합니다"
+      - { icon: "💬", title: 코드 도우미, desc: "프롬프트로 전략 아이디어를\n*파이썬 코드로 바꾸기*", color: blue }
+      - { icon: "📰", title: 텍스트 분석, desc: "뉴스·공시를 LLM으로\n*요약·감성 점수화*", color: violet }
+      - { icon: "🤖", title: 머신러닝 팩터, desc: "여러 지표를 학습해\n*수익률 예측 점수* 만들기", color: emerald }
+    note: "AI가 만든 코드와 신호도 *반드시 백테스트로 검증*합니다"
 
   - file: ch09-knowledge-graph.png
     kicker: CHAPTER 09 · 금융 지식그래프
     layout: triple
     title: 기업 관계를 *그래프*로
-    subtitle: 공급망을 따라가면 한 기업의 소식이 다른 기업에 미칠 영향을 추적할 수 있습니다
+    subtitle: 공급망을 따라가면 한 기업의 소식이 *다른 기업에 미칠 영향*을 추적할 수 있습니다
     rows:
       - { s: { label: A전자, type: 기업, color: blue }, p: 부품을 공급받음, o: { label: B소재, type: 기업, color: emerald } }
       - { s: { label: B소재, type: 기업, color: emerald }, p: 속한 산업, o: { label: 2차전지 소재, type: 산업, color: amber } }
@@ -116,9 +116,9 @@ diagrams:
     columns: 3
     title: 부록 *활용법*
     cards:
-      - { icon: "🐍", title: 코드 모음, desc: "책의 모든 예제 코드\n(code/ 폴더, 자동 검사)", color: blue }
-      - { icon: "📖", title: 용어집, desc: "CAGR·MDD·샤프지수 등\n자주 나오는 용어", color: emerald }
-      - { icon: "🔗", title: 참고자료, desc: "데이터 소스·논문·\n추천 도서", color: amber }
+      - { icon: "🐍", title: 코드 모음, desc: "책의 *모든 예제 코드*\n(code/ 폴더, 자동 검사)", color: blue }
+      - { icon: "📖", title: 용어집, desc: "*CAGR·MDD·샤프지수* 등\n자주 나오는 용어", color: emerald }
+      - { icon: "🔗", title: 참고자료, desc: "*데이터 소스*·논문·\n추천 도서", color: amber }
 
   # ---------- 페이지 이미지 ----------
   - file: p01-3-risk-metrics.png
@@ -127,9 +127,9 @@ diagrams:
     columns: 3
     title: 위험을 재는 *세 가지 지표*
     cards:
-      - { icon: "〰️", title: 변동성, desc: "수익률이 평균에서\n얼마나 흔들리는가\n\n연율화 표준편차", color: blue }
-      - { icon: "📉", title: 최대낙폭 (MDD), desc: "고점 대비 가장 크게\n떨어진 비율\n\n심리적으로 가장 중요", color: red }
-      - { icon: "🏅", title: 샤프지수, desc: "위험 1단위당\n초과수익\n\n(수익률−무위험수익률)÷변동성", color: emerald }
+      - { icon: "〰️", title: 변동성, desc: "수익률이 평균에서\n*얼마나 흔들리는가*\n\n연율화 표준편차", color: blue }
+      - { icon: "📉", title: 최대낙폭 (MDD), desc: "고점 대비 *가장 크게*\n떨어진 비율\n\n심리적으로 가장 중요", color: red }
+      - { icon: "🏅", title: 샤프지수, desc: "*위험 1단위당*\n초과수익\n\n(수익률−무위험수익률)÷변동성", color: emerald }
 
   # ---------- 데이터 시각화 (chart · network · sankey · timeline) ----------
   - file: p01-2-compound.png
@@ -138,7 +138,7 @@ diagrams:
     kind: line
     height: 430
     title: '*복리*는 시간이 길수록 차이가 커집니다'
-    subtitle: '1,000만 원을 연 수익률 5%·7%·10%로 30년 굴렸을 때 (단위: 만 원, 세금·비용 제외 계산값)'
+    subtitle: '1,000만 원을 연 수익률 5%·7%·10%로 *30년* 굴렸을 때 (단위: 만 원, 세금·비용 제외 계산값)'
     categories:
     - 0년
     - 5년
@@ -187,7 +187,7 @@ diagrams:
     kind: bar
     height: 420
     title: 손실이 클수록 *회복은 훨씬 어렵습니다*
-    subtitle: 손실(낙폭) 뒤 원금을 되찾는 데 필요한 수익률
+    subtitle: 손실(낙폭) 뒤 *원금을 되찾는 데 필요한 수익률*
     categories:
     - -10%
     - -20%
@@ -233,14 +233,14 @@ diagrams:
       - 4322
       color: blue
     source: '계산식: 원금 × (1 + 0.07 − 비용률)^30 · 단순화한 계산값'
-    note: 비용 0%와 2%의 차이는 3,290만 원 — 백테스트에도 비용을 꼭 넣으세요
+    note: 비용 0%와 2%의 차이는 *3,290만 원* — 백테스트에도 *비용을 꼭 넣으세요*
   - file: p05-4-overfitting.png
     kicker: 05-4 · 과최적화
     layout: chart
     kind: line
     height: 420
     title: 규칙을 늘릴수록 *과거 성과만* 좋아집니다
-    subtitle: 전략 조건 수에 따른 과거 구간(학습)과 새 구간(검증) 성과 — 개념도 (설명용 가상 수치)
+    subtitle: 전략 조건 수에 따른 과거 구간(학습)과 *새 구간(검증)* 성과 — 개념도 (설명용 가상 수치)
     categories:
     - '1'
     - '2'
@@ -286,7 +286,7 @@ diagrams:
     height: 470
     max: 5
     title: 대표 팩터의 *성격 비교*
-    subtitle: 5점에 가까울수록 해당 특성이 강함 (이 책의 설명용 평가, 실제 성과 수치 아님)
+    subtitle: 5점에 가까울수록 해당 특성이 강함 (이 책의 *설명용 평가*, 실제 성과 수치 아님)
     indicators:
     - 이해하기 쉬움
     - 데이터 구하기
@@ -325,7 +325,7 @@ diagrams:
     height: 500
     arrows: true
     title: 공급망을 *그래프*로 보면
-    subtitle: 회사 사이의 공급 관계를 선으로 이으면 영향이 퍼지는 길이 보입니다 (가상 기업 예시)
+    subtitle: 회사 사이의 공급 관계를 선으로 이으면 *영향이 퍼지는 길*이 보입니다 (가상 기업 예시)
     groups:
       완성품: blue
       부품: emerald
@@ -400,7 +400,7 @@ diagrams:
       - B전자
       - ''
     curveness: 0.05
-    note: G화학에 문제가 생기면 C·D를 거쳐 A·B까지 영향 — 뉴스 한 줄을 연결된 종목 전체로 넓혀 봅니다
+    note: G화학에 문제가 생기면 C·D를 거쳐 *A·B까지 영향* — 뉴스 한 줄을 연결된 종목 전체로 넓혀 봅니다
 
   # ---------- 재미 그림 (만화 · 채팅) ----------
   - file: p01-3-comic-drawdown.png
@@ -416,7 +416,7 @@ diagrams:
       bubbles:
       - who: 😎
         side: left
-        text: 첫해 수익률 +50%! 100만 원이 150만 원이 됐어!
+        text: 첫해 수익률 +50%! 100만 원이 *150만 원*이 됐어!
       - who: 🐶
         side: right
         text: 와, 투자 천재다!
@@ -427,7 +427,7 @@ diagrams:
       bubbles:
       - who: 😰
         side: left
-        text: 둘째 해에 -50%… 그래도 +50, -50이니까 본전이지?
+        text: 둘째 해에 -50%… 그래도 +50, -50이니까 *본전이지?*
       - who: 🐶
         side: right
         text: 음… 계산해 볼까?
@@ -527,7 +527,7 @@ diagrams:
       bubbles:
       - who: 🧐
         side: left
-        text: 나는 가치! 기업 가치보다 싸게 팔리는 주식을 찾아.
+        text: 나는 가치! 기업 가치보다 *싸게 팔리는 주식*을 찾아.
       - who: 🙋
         side: right
         text: PBR 낮은 종목이구나!
@@ -538,7 +538,7 @@ diagrams:
       bubbles:
       - who: 🏃
         side: left
-        text: 나는 모멘텀! 잘 달리던 주식은 당분간 더 달려.
+        text: 나는 모멘텀! *잘 달리던 주식*은 당분간 더 달려.
       - who: 🙋
         side: right
         text: 지난 12개월 수익률을 보면 되겠네.
@@ -607,13 +607,13 @@ diagrams:
       title: 데이터 정제
       desc: '수정주가
 
-        상장폐지 포함'
+        *상장폐지 포함*'
       color: teal
     - icon: 🧠
       title: 신호 만들기
       desc: '그날까지의
 
-        정보만 사용'
+        *정보만 사용*'
       color: indigo
     - icon: ⏩
       title: 하루 늦게
@@ -660,7 +660,7 @@ diagrams:
       bubbles:
       - who: 🤩
         side: left
-        text: '"오늘 올랐으면 보유" 전략! 샤프 18.6, MDD 0%!'
+        text: '"오늘 올랐으면 보유" 전략! *샤프 18.6, MDD 0%*!'
       - who: 🐶
         side: right
         text: 그게 가능해…?
@@ -670,7 +670,7 @@ diagrams:
       bubbles:
       - who: 🐶
         side: left
-        text: 신호는 오늘 종가를 봐야 알 수 있잖아.
+        text: 신호는 *오늘 종가*를 봐야 알 수 있잖아.
       - who: 🤔
         side: right
         text: 어… 그 신호로 오늘 수익을 먹었네?
@@ -749,10 +749,10 @@ diagrams:
       bubbles:
       - who: 🤖
         side: left
-        text: 주문… 주문… 주문… (같은 주문 반복)
+        text: 주문… 주문… 주문… (*같은 주문 반복*)
       - who: 📱
         side: right
-        text: '[알림] 동일 주문 5회 반복 감지!'
+        text: '[알림] *동일 주문 5회 반복 감지*!'
       caption: 버그로 같은 주문이 계속
     - color: amber
       scene: 🛑 ✋ 📴
@@ -810,7 +810,7 @@ diagrams:
     kind: hbar
     height: 360
     title: 멀티팩터가 *위험대비 1위*
-    subtitle: 상위20%−하위20% 연환산 차이 ÷ 변동성 (가상 데이터, 95개월 검증)
+    subtitle: 상위20%−하위20% 연환산 차이 *÷ 변동성* (가상 데이터, 95개월 검증)
     categories:
     - 멀티팩터
     - 저변동성
@@ -866,7 +866,7 @@ diagrams:
       - -4.0
       color: blue
     source: '출처: code/11_costs.py 실행 결과 (가상 데이터)'
-    note: 연간 비용 ≈ 연간 회전율 × 편도 비용
+    note: 연간 비용 ≈ *연간 회전율 × 편도 비용*
   - file: p05-4-overfit-bars.png
     kicker: 05-4 · 과최적화와 검증
     layout: chart
@@ -887,7 +887,7 @@ diagrams:
       - 0.12
       color: red
     source: '출처: code/13_overfitting.py 실행 결과 · 학습1위가 검증에서 평균보다 나았던 비율 52%'
-    note: 여러 번 시도하면 우연히 좋은 조합이 반드시 나옵니다
+    note: 여러 번 시도하면 *우연히 좋은 조합*이 반드시 나옵니다
 
   # ---------- 페이지마다 재미 그림 ----------
   - file: p01-1-comic-rules.png
@@ -902,7 +902,7 @@ diagrams:
       bubbles:
       - who: 😎
         side: left
-        text: 뉴스 보니까 느낌이 와! 오늘 이 종목 산다!
+        text: 뉴스 보니까 *느낌이 와!* 오늘 이 종목 산다!
       - who: 🐶
         side: right
         text: 지난번에도 '느낌'으로 샀다가 물렸잖아…
@@ -916,7 +916,7 @@ diagrams:
         text: 떨어지네… 팔까? 버틸까? 어제 산 이유가 뭐였더라?
       - who: 🐶
         side: right
-        text: 기준이 없으니 매번 흔들리지.
+        text: '*기준이 없으니* 매번 흔들리지.'
       caption: 기분에 따라 흔들리는 결정
     - color: blue
       scene: 📋 🧮 💻
@@ -947,11 +947,11 @@ diagrams:
     start_label: START
     goal_label: GOAL!
     title: 분석 환경 *레벨업* 지도
-    subtitle: 10분이면 끝나는 준비 과정
+    subtitle: '*10분*이면 끝나는 준비 과정'
     stages:
     - icon: 🐍
       title: 파이썬 설치
-      desc: '3.10 이상
+      desc: '*3.10 이상*
 
         PATH 체크'
       color: teal
@@ -1032,14 +1032,14 @@ diagrams:
         text: 주가 데이터 다 받았다! 바로 백테스트 돌려야지!
       - who: 🐶
         side: right
-        text: 잠깐, 점검부터!
+        text: 잠깐, *점검부터!*
       caption: 데이터를 받은 직후
     - color: red
       scene: 📅 📅 ❓
       bubbles:
       - who: 🐶
         side: left
-        text: 같은 날짜가 두 번 들어 있네? 수집 오류야.
+        text: '*같은 날짜가 두 번* 들어 있네? 수집 오류야.'
       - who: 😳
         side: right
         text: index.duplicated()로 찾을 수 있구나!
@@ -1108,7 +1108,7 @@ diagrams:
       bubbles:
       - who: 😎
         side: left
-        text: 정제 끝! 원본 CSV는 용량만 차지하니 지워야지~
+        text: 정제 끝! *원본 CSV는* 용량만 차지하니 지워야지~
       - who: 🐶
         side: right
         text: 정말 지워도 돼…?
@@ -1118,7 +1118,7 @@ diagrams:
       bubbles:
       - who: 😱
         side: left
-        text: 정제 코드에 버그가 있었어! 원본으로 다시 해야 하는데…
+        text: 정제 코드에 버그가 있었어! *원본으로 다시 해야* 하는데…
       - who: 🐶
         side: right
         text: 그 원본, 아까 지웠잖아.
@@ -1186,7 +1186,7 @@ diagrams:
       bubbles:
       - who: 🧑‍🏫
         side: left
-        text: 지난 12개월 동안 가장 잘 달린 종목을 골라 봐요.
+        text: 지난 12개월 동안 *가장 잘 달린 종목*을 골라 봐요.
       - who: 🙋
         side: right
         text: 이 선수가 1등이네요!
@@ -1196,7 +1196,7 @@ diagrams:
       bubbles:
       - who: 🧑‍🏫
         side: left
-        text: 단, 최근 1개월은 빼요. 막 달린 직후엔 숨 고르기(되돌림)가 있거든요.
+        text: 단, *최근 1개월은 빼요*. 막 달린 직후엔 숨 고르기(되돌림)가 있거든요.
       - who: 🙋
         side: right
         text: 그래서 '12-1개월'이구나!
@@ -1268,7 +1268,7 @@ diagrams:
         text: 나는 고변동성 토끼! 확 올랐다가 확 떨어지지!
       - who: 🐢
         side: right
-        text: 나는 천천히, 덜 흔들리며 가.
+        text: 나는 천천히, *덜 흔들리며* 가.
       caption: 고변동성 vs 저변동성
       sfx: 휙휙
     - color: amber
@@ -1279,7 +1279,7 @@ diagrams:
         text: 크게 오를 꿈에 사람들이 날 비싸게 사 줘!
       - who: 🧑‍🏫
         side: right
-        text: 그래서 오히려 기대 수익이 낮아지기도 해요.
+        text: 그래서 오히려 *기대 수익이 낮아지기도* 해요.
       caption: 복권 같은 주식의 함정
     - color: teal
       scene: 🐢 ➡️ 🏁
@@ -1314,13 +1314,13 @@ diagrams:
     stages:
     - icon: 📋
       title: 종목 목록
-      desc: '상장폐지 포함
+      desc: '*상장폐지 포함*
 
         200종목'
       color: teal
     - icon: 🏷️
       title: 팩터 4개
-      desc: '가치·모멘텀
+      desc: '*가치·모멘텀*
 
         퀄리티·저변동성'
       color: indigo
@@ -1368,10 +1368,10 @@ diagrams:
       bubbles:
       - who: 🏄
         side: left
-        text: 20일선이 120일선 위로! 큰 파도다, 올라타자!
+        text: 20일선이 *120일선 위로!* 큰 파도다, 올라타자!
       - who: 🧑‍🏫
         side: right
-        text: 신호는 오늘 종가로 만들고, 매수는 내일!
+        text: 신호는 오늘 종가로 만들고, *매수는 내일!*
       caption: '골든크로스: 보유 시작'
       sfx: 서핑!
     - color: emerald
@@ -1418,7 +1418,7 @@ diagrams:
       bubbles:
       - who: 🧑‍🏫
         side: left
-        text: 주인(X)과 강아지(Y)는 목줄로 묶여 같이 걸어요.
+        text: 주인(X)과 강아지(Y)는 *목줄로 묶여* 같이 걸어요.
       - who: 🙋
         side: right
         text: 두 종목이 함께 움직이는 거네요!
@@ -1428,7 +1428,7 @@ diagrams:
       bubbles:
       - who: 🧑‍🏫
         side: left
-        text: 강아지가 멀리 뛰어가도 목줄 때문에 결국 돌아와요.
+        text: 강아지가 멀리 뛰어가도 목줄 때문에 *결국 돌아와요*.
       - who: 🙋
         side: right
         text: 그 거리가 '스프레드'군요!
@@ -1526,10 +1526,10 @@ diagrams:
       bubbles:
       - who: 😏
         side: left
-        text: 기출문제 25세트를 다 풀어 보고 제일 점수 잘 나온 방법만 골랐지!
+        text: 기출문제 25세트를 다 풀어 보고 *제일 점수 잘 나온 방법만* 골랐지!
       - who: 🐶
         side: right
-        text: 그건 공부한 게 아니라 운 좋은 걸 고른 거 아냐?
+        text: 그건 공부한 게 아니라 *운 좋은 걸 고른 거* 아냐?
       caption: 학습 구간 1위 고르기
     - color: emerald
       scene: 💯 📈 😎
@@ -1605,7 +1605,7 @@ diagrams:
       bubbles:
       - who: 🧑‍🏫
         side: left
-        text: 맑은 날(변동성 낮을 때)은 정상 속도로 달려요.
+        text: 맑은 날(변동성 낮을 때)은 *정상 속도*로 달려요.
       - who: 🙋
         side: right
         text: 투자 비중을 크게!
@@ -1615,7 +1615,7 @@ diagrams:
       bubbles:
       - who: 🧑‍🏫
         side: left
-        text: 비가 오면(변동성 높을 때) 속도를 줄여요. 비중 = 15% ÷ 최근 변동성.
+        text: 비가 오면(변동성 높을 때) 속도를 줄여요. *비중 = 15% ÷ 최근 변동성*.
       - who: 🙋
         side: right
         text: 자동으로 감속하는 장치네요!
@@ -1649,7 +1649,7 @@ diagrams:
     start_label: START
     goal_label: GOAL!
     title: 자동매매 *연결* 지도
-    subtitle: 실계좌는 맨 마지막에, 아주 작게
+    subtitle: 실계좌는 *맨 마지막에, 아주 작게*
     stages:
     - icon: 🔑
       title: 앱키 발급
@@ -1659,7 +1659,7 @@ diagrams:
       color: teal
     - icon: 🔐
       title: 키 숨기기
-      desc: '환경변수 .env
+      desc: '*환경변수 .env*
 
         .gitignore'
       color: indigo
@@ -1736,10 +1736,10 @@ diagrams:
       bubbles:
       - who: 🧑‍💼
         side: left
-        text: 오늘 공시 3,000건… 다 읽을 수가 없어!
+        text: 오늘 공시 3,000건… *다 읽을 수가 없어!*
       - who: 🤖
         side: right
-        text: 제가 읽고 사건 유형·방향·강도를 JSON으로 정리할게요.
+        text: 제가 읽고 *사건 유형·방향·강도*를 JSON으로 정리할게요.
       caption: 수천 건 문서를 구조화
     - color: teal
       scene: 🧾 ➡️ 🏷️
@@ -1817,7 +1817,7 @@ diagrams:
         text: '속보: G화학 공장에 사고! (가상의 뉴스)'
       - who: 🙋
         side: right
-        text: G화학 주식만 보면 되나요?
+        text: '*G화학 주식만* 보면 되나요?'
       caption: 한 회사의 사건
       sfx: 속보!
     - color: teal
@@ -1825,7 +1825,7 @@ diagrams:
       bubbles:
       - who: 🧑‍🏫
         side: left
-        text: 그래프로 보면 G화학 →(공급)→ C배터리, D반도체로 이어져요.
+        text: 그래프로 보면 G화학 →(공급)→ *C배터리, D반도체*로 이어져요.
       - who: 🙋
         side: right
         text: 관계를 한 번 따라갔네요!
@@ -1887,11 +1887,11 @@ diagrams:
     start_label: START
     goal_label: GOAL!
     title: 예제 코드 *실행 순서* 지도
-    subtitle: 이 순서로 돌려 보면 책 전체가 이어집니다
+    subtitle: '*이 순서로* 돌려 보면 책 전체가 이어집니다'
     stages:
     - icon: 📈
       title: 01·02
-      desc: '수익률·위험
+      desc: '*수익률·위험*
 
         기초 지표'
       color: teal
@@ -1975,11 +1975,11 @@ diagrams:
       title: 이 책 완주
       desc: '예제 18개
 
-        직접 실행'
+        *직접 실행*'
       color: teal
     - icon: 🏛️
       title: 공식 데이터
-      desc: 'KRX·OpenDART
+      desc: '*KRX·OpenDART*
 
         ECOS·FRED'
       color: indigo
@@ -2030,10 +2030,10 @@ diagrams:
       bubbles:
       - who: 🐣
         side: left
-        text: 뉴스에서 좋다길래 샀는데… 사자마자 떨어졌어요 😭
+        text: 뉴스에서 좋다길래 샀는데… *사자마자 떨어졌어요* 😭
       - who: 🦊
         side: right
-        text: 기분 말고, 누가 해도 똑같은 규칙을 만들어 봐.
+        text: 기분 말고, *누가 해도 똑같은 규칙*을 만들어 봐.
       caption: 01장 · 퀀트는 숫자와 규칙으로 투자합니다
     - color: indigo
       scene: 🐍 🗃️ 🧪
@@ -2082,7 +2082,7 @@ diagrams:
       bubbles:
       - who: 🐣
         side: left
-        text: 마트에서 수박이 반값이길래 3통 샀어요! 싼 게 최고죠!
+        text: 마트에서 수박이 반값이길래 3통 샀어요! *싼 게 최고죠!*
       - who: 🦊
         side: right
         text: 왜 반값인지 봤어? 주식도 똑같아.
@@ -2096,7 +2096,7 @@ diagrams:
         text: 집에 와서 잘랐더니 속이 다 물러 있어요…
       - who: 🦊
         side: right
-        text: 그게 가치 함정이야. 싼 데는 이유가 있을 수 있어.
+        text: 그게 *가치 함정*이야. 싼 데는 이유가 있을 수 있어.
       caption: 사업이 망가져서 싼 주식도 있다
     - color: amber
       scene: 🔍 🍉 ✅
@@ -2174,10 +2174,10 @@ diagrams:
       bubbles:
       - who: 🐣
         side: left
-        text: 이상해요… 맛있는 재료 맛이 다 묻혔어요.
+        text: 이상해요… *맛있는 재료 맛이 다 묻혔어요*.
       - who: 🦊
         side: right
-        text: 퀄리티 팩터도 그랬어. 효과 있는 ROE에 효과 없는 부채비율을 같은 무게로 섞었거든.
+        text: 퀄리티 팩터도 그랬어. 효과 있는 ROE에 *효과 없는 부채비율*을 같은 무게로 섞었거든.
       caption: 가상 데이터 결과 연 0.8% — 거의 효과 없음
     - color: amber
       scene: 🧪 🔬 📋
@@ -2214,10 +2214,10 @@ diagrams:
       bubbles:
       - who: 🐣
         side: left
-        text: 평소보다 많이 떨어졌어요. 고무줄처럼 다시 올라오겠죠? 지금 살래요!
+        text: 평소보다 많이 떨어졌어요. *고무줄처럼* 다시 올라오겠죠? 지금 살래요!
       - who: 🦊
         side: right
-        text: 평균이 그대로일 때는 그럴 수 있지.
+        text: '*평균이 그대로일 때*는 그럴 수 있지.'
       caption: 평균에서 멀어지면 돌아온다는 가정
     - color: amber
       scene: 📈 🏃 😮
@@ -2265,7 +2265,7 @@ diagrams:
       bubbles:
       - who: 🐣
         side: left
-        text: 주식 60, 채권 40으로 예쁘게 심었어요. 이제 그냥 두면 되죠?
+        text: 주식 60, 채권 40으로 예쁘게 심었어요. 이제 *그냥 두면 되죠?*
       - who: 🦊
         side: right
         text: 잘 자라는 쪽이 정원을 다 덮을 수도 있어.
@@ -2276,7 +2276,7 @@ diagrams:
       bubbles:
       - who: 🐣
         side: left
-        text: 가상 데이터로 몇 년 내버려 뒀더니 주식이 78%가 됐어요. 수익도 제일 높고요!
+        text: 가상 데이터로 몇 년 내버려 뒀더니 *주식이 78%*가 됐어요. 수익도 제일 높고요!
       - who: 🦊
         side: right
         text: 대신 MDD가 −19.1%로 커졌지. 처음 계획한 정원이 아니야.
@@ -2351,7 +2351,7 @@ diagrams:
         text: '길 건너 마주 보는 두 카페는 커피값이 늘 비슷하게 오르내려요.'
       - who: 🦊
         side: right
-        text: '그 차이를 스프레드라고 해. 페어 트레이딩은 그 차이에 거는 거야.'
+        text: '그 차이를 *스프레드*라고 해. 페어 트레이딩은 그 차이에 거는 거야.'
       caption: 함께 움직이는 두 가게
     - color: amber
       scene: 📈 📉 ↔️
@@ -2362,7 +2362,7 @@ diagrams:
         text: '한쪽만 갑자기 비싸졌어요! 차이가 평소보다 2배 넘게 벌어졌네요.'
       - who: 🦊
         side: right
-        text: 'z-점수가 ±2를 넘으면 비싼 쪽을 팔고 싼 쪽을 사. 차이가 줄면 정리하고.'
+        text: '*z-점수가 ±2*를 넘으면 비싼 쪽을 팔고 싼 쪽을 사. 차이가 줄면 정리하고.'
       caption: 차이가 크게 벌어지면
     - color: teal
       scene: ⏳ 🔁 📐
@@ -2403,14 +2403,14 @@ diagrams:
         text: '제일 맛있는 고기 반찬만 가득 담았어요! 가상 데이터로도 주식 100%가 수익 17.1%로 최고예요.'
       - who: 🦊
         side: right
-        text: '대신 체할 때도 크지. MDD −25.2%야.'
+        text: '대신 체할 때도 크지. *MDD −25.2%*야.'
       caption: 주식 100%
     - color: indigo
       scene: 🍖 🥦 🍱
       bubbles:
       - who: 🦊
         side: left
-        text: '고기 60, 채소 40으로 담아 봐. 수익은 9.9%로 줄지만 변동성 10.4%, MDD −17.4%로 편안해져.'
+        text: '*고기 60, 채소 40*으로 담아 봐. 수익은 9.9%로 줄지만 변동성 10.4%, MDD −17.4%로 편안해져.'
       - who: 🐣
         side: right
         text: '덜 짜릿하지만 끝까지 먹을 수 있겠어요.'
@@ -2480,10 +2480,10 @@ diagrams:
       bubbles:
       - who: 🐣
         side: left
-        text: '03장에선 가치·모멘텀·퀄리티·저변동성을 같은 양으로 섞었잖아요.'
+        text: '03장에선 가치·모멘텀·퀄리티·저변동성을 *같은 양으로* 섞었잖아요.'
       - who: 🦊
         side: right
-        text: '머신러닝은 과거 데이터를 보고 양념마다 비율을 정해 줘.'
+        text: '머신러닝은 과거 데이터를 보고 양념마다 *비율을 정해 줘*.'
       caption: 같은 무게로 섞던 양념
     - color: amber
       scene: 🤖 ⚖️ 📋
@@ -2535,7 +2535,7 @@ diagrams:
         text: '가상 종목 B는 3년 동안 +21.7%였대요!'
       - who: 🦊
         side: right
-        text: '그게 누적수익률이야. 처음부터 끝까지 총 얼마 늘었나.'
+        text: '그게 *누적수익률이야*. 처음부터 끝까지 총 얼마 늘었나.'
       caption: 누적수익률
     - color: amber
       scene: 📅 ➗ 🤔
@@ -2545,7 +2545,7 @@ diagrams:
         text: '그럼 1년에 7%쯤이네요. 21.7을 3으로 나누면…'
       - who: 🦊
         side: right
-        text: '나누면 안 돼. 복리로 계산한 연평균(CAGR)은 6.76%야.'
+        text: '나누면 안 돼. 복리로 계산한 연평균(CAGR)은 *6.76%야*.'
       caption: 기간이 다르면 CAGR로
     - color: red
       scene: 📉 📈 😵
@@ -2616,14 +2616,14 @@ diagrams:
         text: '모멘텀이 연 8.1%로 좋던데, 모멘텀만 쓰면 안 돼요?'
       - who: 🦊
         side: right
-        text: '에이스도 슬럼프가 와. 한 팩터는 몇 년씩 부진할 수 있어.'
+        text: '에이스도 *슬럼프*가 와. 한 팩터는 몇 년씩 부진할 수 있어.'
       caption: 한 선수만 믿으면
     - color: amber
       scene: 🧩 🤝 📉
       bubbles:
       - who: 🦊
         side: left
-        text: '가치·모멘텀·퀄리티·저변동성의 상관계수가 −0.16에서 0.09 사이야. 거의 따로 움직이지.'
+        text: '가치·모멘텀·퀄리티·저변동성의 상관계수가 *−0.16에서 0.09 사이*야. 거의 따로 움직이지.'
       - who: 🐣
         side: right
         text: '한 선수가 쉴 때 다른 선수가 뛰는 팀이네요!'
@@ -2697,7 +2697,7 @@ diagrams:
         text: '주가 데이터에 빈칸이 2개 있어요. 그냥 지울까요?'
       - who: 🦊
         side: right
-        text: '앞 값으로 채우는 게 기본이야. 대신 몇 칸 채웠는지 꼭 기록해.'
+        text: '*앞 값으로 채우는* 게 기본이야. 대신 몇 칸 채웠는지 꼭 기록해.'
       caption: 빈칸은 표시하고 채우기
     - color: red
       scene: ✂️ 📉 😱
@@ -2708,7 +2708,7 @@ diagrams:
         text: '하루 만에 51,000원에서 26,000원! 대폭락이에요!'
       - who: 🦊
         side: right
-        text: '1주를 2주로 나눈 액면분할이야. 수정주가로 바꾸면 그날 수익률은 +2%.'
+        text: '1주를 2주로 나눈 *액면분할*이야. 수정주가로 바꾸면 그날 수익률은 +2%.'
       caption: 가짜 폭락
     - color: amber
       scene: 👻 📋 🧮
@@ -2755,4 +2755,79 @@ diagrams:
     bubbles:
     - {who: 🐣, side: left, text: '21.67%를 3으로 나누면 7.2% 아니에요?'}
     - {who: 🐢, side: right, text: '그건 단리 계산이야. 복리는 *거듭제곱*으로 나눠야 해. 그래서 6.76%!'}
+    note: 가상 데이터 결과입니다 — 과거 성과가 미래 수익을 보장하지 않습니다
+
+  - file: p01-3-formula-sharpe.png
+    kicker: 01-3 · 위험 측정
+    layout: formula
+    title: '공식 카드: 위험 1단위당 *얼마나 벌었나*'
+    subtitle: 샤프지수 — 말 → 식 → 숫자 → 코드 (가상 데이터, code/02_risk.py 실행 결과)
+    say: '연수익률에서 *무위험수익률*을 빼고, 그만큼 벌려고 견딘 흔들림(변동성)으로 나눕니다.'
+    formula: 'Sharpe = \frac{R - R_f}{\sigma}'
+    labels:
+      - {sym: 'R', name: '연수익률', color: blue}
+      - {sym: 'R_f', name: '무위험수익률 (가정 연 3%)', color: emerald}
+      - {sym: '\sigma', name: '*연율화 변동성*', color: amber}
+    numbers: ['\frac{0.080 - 0.03}{0.152}', '\approx 0.33']
+    result: '종목 B의 샤프지수는 *약 0.33* — A(−0.24)·C(−1.07)보다 위험 대비 성과가 좋습니다'
+    code: {line: 'sharpe = (annual_return - risk_free) / vol', path: 'code/02_risk.py'}
+    bubbles:
+      - {who: 🐣, side: left, text: '수익률만 높으면 좋은 거 아니에요?'}
+      - {who: 🐢, side: right, text: '같은 수익이면 *덜 흔들린* 쪽이 낫지. 그걸 한 숫자로 본 게 샤프지수야.'}
+    note: 가상 데이터 결과입니다 — 과거 성과가 미래 수익을 보장하지 않습니다
+
+  - file: p04-2-formula-zscore.png
+    kicker: 04-2 · 평균회귀
+    layout: formula
+    title: '공식 카드: 평균에서 *몇 칸* 떨어졌나'
+    subtitle: z-점수 — 볼린저 평균회귀 규칙 (가상 데이터, code/07_mean_reversion.py 실행 결과)
+    say: '오늘 가격이 20일 평균에서 얼마나 떨어졌는지를 *표준편차 몇 개*로 잽니다.'
+    formula: 'z = \frac{P - MA_{20}}{\sigma_{20}}'
+    labels:
+      - {sym: 'P', name: '오늘 가격', color: blue}
+      - {sym: 'MA_{20}', name: '20일 평균', color: emerald}
+      - {sym: '\sigma_{20}', name: '20일 표준편차', color: amber}
+    numbers: ['z < -2 \rightarrow \text{매수}', 'z > 0 \rightarrow \text{매도}', '\text{진입 12회}']
+    result: '종목 B: 누적 *−1.7%* — 그냥 보유(+21.7%)보다 나빴어요'
+    code: {line: 'z = (price - ma) / sd', path: 'code/07_mean_reversion.py'}
+    bubbles:
+      - {who: 🐣, side: left, text: 'z가 −2면 많이 싸진 거니까 무조건 사면 되죠?'}
+      - {who: 🐢, side: right, text: '평균이 그대로일 때만! 꾸준히 오르는 종목에선 *평균 자체가 움직여*.'}
+    note: 가상 데이터 결과입니다 — 과거 성과가 미래 수익을 보장하지 않습니다
+
+  - file: p05-2-formula-cost.png
+    kicker: 05-2 · 거래 비용
+    layout: formula
+    title: '공식 카드: 1년에 *비용으로 새는* 돈'
+    subtitle: 연간 비용 어림 계산 (가상 데이터, code/11_costs.py 실행 결과)
+    say: '1년 동안 포트폴리오를 몇 번 갈아치웠는지(회전율)에 *한 번 사고팔 때 비용*을 곱합니다.'
+    formula: '\text{연간 비용} \approx \text{연회전율} \times \text{편도 비용}'
+    labels:
+      - {sym: '\text{연회전율}', name: '1년에 몇 배 갈아치웠나', color: blue}
+      - {sym: '\text{편도 비용}', name: '수수료·세금·*슬리피지*', color: red}
+    numbers: ['15.7 \times 0.003', '\approx 0.047', '\text{연 약 4.7%}']
+    result: '5/20일 전략: 비용 30bp에서 CAGR −8.8% → *−13.0%*'
+    code: {line: '"연회전율": bt["pos"].diff().abs().sum() / 3', path: 'code/11_costs.py'}
+    bubbles:
+      - {who: 🐣, side: left, text: '0.3%면 정말 작은 비용인데요?'}
+      - {who: 🐢, side: right, text: '1년에 15번 넘게 갈아타면 *연 4.7%*야. 기대 초과수익보다 클 수도 있어.'}
+    note: 어림식은 복리 효과를 빼고 단순히 곱한 값이라 실제 CAGR 차이(4.2%p)와 조금 다릅니다
+
+  - file: p06-3-formula-voltarget.png
+    kicker: 06-3 · 낙폭 관리
+    layout: formula
+    title: '공식 카드: 흔들리면 *비중을 줄인다*'
+    subtitle: 변동성 타기팅 (가상 데이터, code/16_position_sizing.py 실행 결과)
+    say: '목표 변동성을 최근 변동성으로 나눈 만큼만 투자합니다. 시장이 거칠수록 *비중이 자동으로* 줄어요.'
+    formula: 'w = \min\left(\frac{\sigma_{target}}{\sigma_{recent}}, 1\right)'
+    labels:
+      - {sym: 'w', name: '투자 비중 (최대 100%)', color: blue}
+      - {sym: '\sigma_{target}', name: '목표 변동성 15%', color: emerald}
+      - {sym: '\sigma_{recent}', name: '*최근 20일* 변동성', color: amber}
+    numbers: ['\sigma_{target} = 0.15', '\text{평균 비중 39.7%}']
+    result: '종목 C: 변동성 39.3% → *15.7%*, MDD −84.5% → −47.2%'
+    code: {line: 'weight = (0.15 / realized).clip(upper=1.0).shift(1)', path: 'code/16_position_sizing.py'}
+    bubbles:
+      - {who: 🐣, side: left, text: '이렇게 하면 손실이 아예 안 나요?'}
+      - {who: 🐢, side: right, text: '아니, 막는 게 아니라 *줄이는* 거야. 이 예에서도 −47.2% 낙폭이 있었어.'}
     note: 가상 데이터 결과입니다 — 과거 성과가 미래 수익을 보장하지 않습니다
