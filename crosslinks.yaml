@@ -1,0 +1,49 @@
+# 시리즈 교차 링크 — 이 파일을 고치고 python generate.py (또는 python tools/crosslinks.py) 실행
+# 페이지별로 '📚 시리즈 함께 보기' 상자를 만듭니다. 제목·장 번호는 위키독스 목차에서 자동으로 가져옵니다.
+#   book: ai | pseudonym | quant | ontology
+#   id:   위키독스 페이지 번호 (책 첫 페이지로 보내려면 id 를 빼거나 책 번호를 적음)
+#   chapter: 대상 페이지가 사라졌을 때 대신 보낼 장 번호 (예: "05")
+#   why:  독자에게 보여 줄 한 줄 설명
+pages:
+  01-4-setup:
+  - to:
+    - book: ai
+      id: 496196
+      chapter: '05'
+      why: 막힐 때 AI에게 오류를 물어보는 법
+  08-1-prompt-to-code:
+  - to:
+    - book: ai
+      id: 495840
+      chapter: '02'
+      why: 역할·맥락·과제·형식·예시로 요청하기
+    - book: ai
+      id: 496527
+      chapter: '04'
+      why: 코드 요청 프롬프트 레시피
+  08-2-news-llm:
+  - to:
+    - book: ai
+      id: 496517
+      chapter: '03'
+      why: 긴 공시는 인용 먼저, 답은 나중에
+    - book: ai
+      id: 496189
+      chapter: '01'
+      why: LLM 요약의 숫자를 원문과 대조하기
+  09-1-overview:
+  - to:
+    - book: ontology
+      id: 496411
+      chapter: '01'
+      why: 지식그래프의 기초 개념
+    - book: ontology
+      id: 496509
+      chapter: 08
+      why: 공급망 지식그래프를 만드는 실전 프로젝트
+  02-1-sources:
+  - to:
+    - book: pseudonym
+      id: 496572
+      chapter: '05'
+      why: 개인 단위 금융 데이터를 분석에 쓸 때의 절차
