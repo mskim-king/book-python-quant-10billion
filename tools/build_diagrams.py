@@ -20,6 +20,7 @@ layout 종류
     chart    데이터 그래프 kind: bar|hbar|line|radar|scatter (categories, series, indicators, points, quadrants)
     network  관계도 (nodes: [{name, group, x, y, size, shape}], groups, links: [[a, b, 라벨]], arrows)
     sankey   흐름도 (nodes: [{name, color}], links: [[a, b, 값]])
+    formula  공식 카드 4단(say, formula, labels[sym,name,color], numbers, result, code{line,path}, bubbles) — 단순 HTML 수식 (frac·위첨자·아래첨자·text, 표준안 5-4)
     comic    만화 컷 (panels: [{scene, bubbles: [{who, side, text}], caption, sfx, color}], columns)
     quest    게임 지도 (stages: [{icon, title, desc, xp, color}], start_label, goal_label, columns)
     chat     채팅 대화 (messages: [{name, avatar, side, text}], chat_title)
@@ -575,6 +576,35 @@ h1 em {{ -webkit-background-clip: border-box; background: linear-gradient(transp
 .cap em {{ font-style: normal; background: linear-gradient(transparent 50%, #FFFFFF 50%, #FFFFFF 92%, transparent 92%); padding: 0 3px; }}
 .msg.r > div {{ text-align: right; }}
 .msg.r .tx {{ text-align: left; }}
+/* 공식 카드 formula (표준안 5-4): 단순 HTML 수식 */
+.m {{ font-family: 'DejaVu Serif', serif; font-style: italic; white-space: nowrap; }}
+.m .up {{ font-style: normal; font-family: 'JuaL','Jua'; }}
+.m .nm {{ font-style: normal; }}
+.m .frac {{ display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; margin: 0 4px; }}
+.m .frac > span:first-child {{ border-bottom: 3px solid currentColor; padding: 0 6px; }}
+.m .sq {{ border-top: 3px solid currentColor; padding: 0 4px; }}
+.m sup, .m sub {{ font-size: 62%; }}
+.m .bp {{ display: inline-block; font-style: normal; font-size: 190%; line-height: 1; vertical-align: middle; transform: scaleX(.7); margin-top: -.12em; }}
+.fx {{ display: flex; flex-direction: column; gap: 18px; }}
+.fx .frw {{ position: relative; background: #fff; border: 3px solid {INK}; border-radius: 22px; box-shadow: 5px 5px 0 {INK}; padding: 22px 26px 20px 160px; min-height: 70px; }}
+.fx .ftg {{ position: absolute; left: 18px; top: 18px; font-family: 'JuaL','Jua'; font-size: 24px; background: #FDE047; color: {INK}; border: 3px solid {INK}; border-radius: 14px; padding: 4px 12px; transform: rotate(-3deg); }}
+.fx .fsy {{ font-family: 'GaeguL','Gaegu'; font-weight: 700; font-size: 30px; letter-spacing: -0.06em; line-height: 1.4; color: #1E293B; }}
+.fx .fbd {{ background: #1F3A2E; color: #F8FAFC; }}
+.fx .fm {{ font-size: 46px; text-align: center; padding: 4px 0 12px; }}
+.fx .fm .m {{ color: #FEF9C3; }}
+.fx .flb {{ display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }}
+.fx .fl {{ display: flex; align-items: center; gap: 10px; background: #fff; color: {INK}; border: 3px solid var(--c2); border-radius: 16px; padding: 6px 14px; }}
+.fx .fs {{ font-size: 28px; color: var(--c1); }}
+.fx .fn {{ font-family: 'GaeguL','Gaegu'; font-weight: 700; font-size: 26px; letter-spacing: -0.06em; }}
+.fx .fnm {{ display: flex; align-items: center; gap: 14px; flex-wrap: wrap; font-size: 30px; }}
+.fx .nb {{ background: #F1F5F9; border: 2px dashed #94A3B8; border-radius: 14px; padding: 6px 14px; }}
+.fx .ar {{ font-family: 'JuaL'; font-size: 32px; color: #64748B; }}
+.fx .frs {{ margin-top: 12px; font-family: 'JuaL','Jua'; font-size: 28px; color: {INK}; }}
+.fx .fcd {{ display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }}
+.fx .fcd code {{ font-family: 'DejaVu Sans Mono', monospace; font-size: 23px; background: #0F172A; color: #A7F3D0; padding: 10px 18px; border-radius: 12px; }}
+.fx .fpt {{ font-family: 'GaeguL','Gaegu'; font-weight: 700; font-size: 24px; color: #475569; }}
+.fx .fxb {{ display: flex; flex-direction: column; gap: 14px; }}
+.fx .fn em, .fx .fsy em, .fx .frs em {{ font-style: normal; background: linear-gradient(transparent 50%, #FDE047 50%, #FDE047 92%, transparent 92%); padding: 0 3px; }}
 """
 
 
@@ -674,10 +704,125 @@ def atlas(d, th):
             + "".join(cells) + '</div>')
 
 
+# ---------- 공식 카드 (formula) — 외부 라이브러리 없는 단순 HTML 수식 ----------
+# 표기: \frac{a}{b}  x^{2}  x_{t}  \text{한글}  \sqrt{x}  \times \le \ge \approx \cdot \pm \ne \sum \sigma \epsilon \mu \ln \min \max
+_SYM = {"times": "×", "le": "≤", "ge": "≥", "approx": "≈", "cdot": "·", "pm": "±", "ne": "≠", "sum": "Σ",
+        "sigma": "σ", "epsilon": "ε", "varepsilon": "ε", "mu": "μ", "lambda": "λ", "alpha": "α", "beta": "β",
+        "Delta": "Δ", "infty": "∞", "rightarrow": "→", "to": "→"}
+_FUNC = {"ln", "log", "min", "max", "exp"}
+
+
+def _grp(s, i):
+    """s[i] == '{' 일 때 짝 맞는 '}' 까지의 내용과 다음 위치."""
+    depth, j = 0, i
+    while j < len(s):
+        if s[j] == "{": depth += 1
+        elif s[j] == "}":
+            depth -= 1
+            if depth == 0:
+                return s[i + 1:j], j + 1
+        j += 1
+    raise ValueError(f"중괄호 짝이 맞지 않음: {s}")
+
+
+def _arg(s, i):
+    while i < len(s) and s[i] == " ":
+        i += 1
+    if i < len(s) and s[i] == "{":
+        return _grp(s, i)
+    return s[i:i + 1], i + 1
+
+
+def _plain(t):
+    out, buf, kind = [], "", None
+    for ch in t:
+        k = "ko" if "가" <= ch <= "힣" else ("nm" if ch.isdigit() or (ch in ".,%" and kind == "nm") else "x")
+        if k != kind and buf:
+            out.append((kind, buf)); buf = ""
+        buf += ch; kind = k
+    if buf:
+        out.append((kind, buf))
+    out = [(k, b.replace("-", "−") if k == "x" else b) for k, b in out]
+    return "".join(f'<span class="up">{esc(b)}</span>' if k == "ko" else f'<span class="nm">{esc(b)}</span>' if k == "nm" else esc(b) for k, b in out)
+
+
+def _math(s):
+    out, i, plain = [], 0, ""
+    def flush():
+        nonlocal plain
+        if plain:
+            out.append(_plain(plain)); plain = ""
+    while i < len(s):
+        c = s[i]
+        if c == "\\":
+            j = i + 1
+            while j < len(s) and s[j].isalpha():
+                j += 1
+            name = s[i + 1:j] or s[j:j + 1]
+            if not s[i + 1:j]:
+                j += 1
+            flush()
+            if name in ("frac", "tfrac", "dfrac"):
+                a, j = _arg(s, j); b, j = _arg(s, j)
+                out.append(f'<span class="frac"><span>{_math(a)}</span><span>{_math(b)}</span></span>')
+            elif name == "text":
+                a, j = _arg(s, j); out.append(f'<span class="up">{esc(a)}</span>')
+            elif name == "sqrt":
+                a, j = _arg(s, j); out.append(f'√<span class="sq">{_math(a)}</span>')
+            elif name in _FUNC:
+                out.append(f'<span class="nm">{name}</span>')
+            elif name in _SYM:
+                out.append(_SYM[name])
+            elif name in ("left", "right"):
+                br = s[j:j + 1]
+                j += 1
+                if br and br != ".":
+                    out.append(f'<span class="bp">{esc(br)}</span>')
+            elif name in (",", " ", ";"):
+                out.append(" ")
+            elif name in ("{", "}", "%"):
+                out.append(esc(name))
+            else:
+                raise ValueError(f"지원하지 않는 기호 \\{name} — 표준안 5-4 표 참고 ({s})")
+            i = j
+        elif c in "^_":
+            flush()
+            a, i = _arg(s, i + 1)
+            tag = "sup" if c == "^" else "sub"
+            out.append(f"<{tag}>{_math(a)}</{tag}>")
+        elif c in "{}":
+            flush(); i += 1
+        else:
+            plain += c; i += 1
+    flush()
+    return "".join(out)
+
+
+def math_html(s) -> str:
+    return f'<span class="m">{_math(str(s))}</span>'
+
+
+def formula(d, th):
+    H = title_html
+    f_html = d.get("formula_html") or math_html(d["formula"])
+    labels = "".join(f'<div class="fl" style="{vars_(l.get("color"))}"><span class="fs">{l.get("sym_html") or math_html(l["sym"])}</span>'
+                     f'<span class="fn">{H(l["name"])}</span></div>' for l in d.get("labels", []))
+    nums = '<span class="ar">→</span>'.join(f'<div class="nb">{math_html(n)}</div>' for n in d.get("numbers", []))
+    bub = "".join(f'<div class="bb {"r" if b.get("side") == "right" else "l"}"><span class="av">{esc(b.get("who", "🙂"))}</span>{H(b["text"])}</div>'
+                  for b in d.get("bubbles", []))
+    code = d.get("code") or {}
+    code_row = (f'<div class="frw"><div class="ftg">④ 코드로</div><div class="fcd"><code>{esc(code.get("line", ""))}</code>'
+                f'<span class="fpt">{esc(code.get("path", ""))}</span></div></div>') if code else ""
+    return (f'<div class="fx"><div class="frw"><div class="ftg">① 말로</div><div class="fsy">{H(d["say"])}</div></div>'
+            f'<div class="frw fbd"><div class="ftg">② 식으로</div><div class="fm">{f_html}</div><div class="flb">{labels}</div></div>'
+            f'<div class="frw"><div class="ftg">③ 숫자로</div><div class="fnm">{nums}</div><div class="frs">{H(d.get("result", ""))}</div></div>'
+            f'{code_row}<div class="bubbles fxb">{bub}</div></div>')
+
+
 LAYOUTS = {"flow": flow, "cards": cards, "compare": compare, "matrix": matrix,
            "spectrum": spectrum, "triple": triple, "stack": stack, "bars": bars,
            "chart": chart, "network": network, "sankey": sankey, "timeline": timeline,
-           "comic": comic, "quest": quest, "chat": chat, "atlas": atlas}
+           "comic": comic, "quest": quest, "chat": chat, "atlas": atlas, "formula": formula}
 
 
 def title_html(t: str) -> str:
@@ -698,7 +843,7 @@ def page(d: dict, th: dict) -> str:
     lib = f'<script src="{ECHARTS.as_uri()}"></script>' if d["layout"] in VIZ else ""
     if lib and (d.get("style") or th.get("style")) == "fun":
         lib = "<script>window.FUN=true</script>" + lib
-    fun = (d.get("style") or th.get("style")) == "fun" or d["layout"] in ("comic", "quest", "chat", "atlas")
+    fun = (d.get("style") or th.get("style")) == "fun" or d["layout"] in ("comic", "quest", "chat", "atlas", "formula")
     style = css(th) + (fun_css(th) if fun else "")
     return (f'<!doctype html><html><head><meta charset="utf-8"><style>{style}</style>{lib}</head><body><div id="c">'
             f'<div class="topbar"></div><div class="mark">{esc(mark)}</div><div class="z">'
