@@ -15,7 +15,8 @@ ROOT = Path(__file__).resolve().parent.parent
 FUN = {"comic", "chat", "quest", "atlas"}
 DEFAULT = {
     "levels": {"I1": "error", "I2": "warn", "I3": "error", "I4": "error", "I5": "warn",
-               "I6": "warn", "I7": "warn", "M1": "error", "M2": "warn", "M3": "warn"},
+               "I6": "warn", "I7": "warn", "M1": "error", "M2": "warn", "M3": "warn",
+               "M4": "warn", "M5": "error"},
     "exempt": {"I1": ["appendix"], "I2": ["chapter", "appendix"]},
     "extra_allowed_images": [],
 }
@@ -25,6 +26,7 @@ DESC = {
     "I5": "diagrams.yaml 에 정의되지 않은 그림", "I6": "사진 아래 출처 줄 없음",
     "I7": "파일 이름 규칙(4-1) 위반", "M1": "$$ 블록 수식의 짝이 맞지 않음",
     "M2": "인라인 수식에 공백 ($ x $)", "M3": "블록 수식 앞뒤에 설명 문장이 없음",
+    "M4": "블록 수식 근처에 4단 구성(① 말로·③ 숫자로)이 없음", "M5": "④ 코드로에 적은 code/ 파일이 없음",
 }
 IMG = re.compile(r"!\[([^\]]*)\]\(\.\./assets/([^)\s]+)\)")
 NAME_OK = re.compile(r"^(ch\d{2}-|p\d{2}(-\d+)?-|photo-|intro-comic\.|cover\.|tools/)")
@@ -107,6 +109,15 @@ def check_page(path: Path, layouts: dict, rules: dict) -> tuple[str, list[tuple[
         around = [l.strip() for l in blines[max(0, i - 4):i] if l.strip()]
         if not around or around[-1].startswith("#"):
             add("M3", f"{i + 1}행 근처")
+    for i in opens:
+        near = "\n".join(blines[max(0, i - 15):i + 15])
+        if "① 말로" not in near or "③ 숫자로" not in near:
+            add("M4", f"{i + 1}행 근처")
+    for ln in lines:
+        if "④ 코드로" in ln:
+            for f in re.findall(r"code/[\w./-]+\.py", ln):
+                if not (ROOT / f).exists():
+                    add("M5", f)
     return kind, issues
 
 
