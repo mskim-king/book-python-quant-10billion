@@ -169,7 +169,7 @@ def vars_(color: str | None, default: str = "indigo") -> str:
 
 
 def ex(item) -> str:
-    return f'<div class="ex"><b>예</b>{esc(item["ex"])}</div>' if item.get("ex") else ""
+    return f'<div class="ex"><b>예</b>{title_html(item["ex"])}</div>' if item.get("ex") else ""
 
 
 def badge(icon) -> str:
@@ -186,20 +186,20 @@ def flow(d, th):
         if i > 1:
             out.append(f'<div class="conn">{ARROW}</div>')
         out.append(f'<div class="card step" style="{vars_(s.get("color"))}"><div class="num">STEP {i:02d}</div>'
-                   f'{badge(s.get("icon"))}<div class="t">{esc(s["title"])}</div><div class="d">{esc(s.get("desc"))}</div>{ex(s)}</div>')
+                   f'{badge(s.get("icon"))}<div class="t">{title_html(s["title"])}</div><div class="d">{title_html(s.get("desc"))}</div>{ex(s)}</div>')
     return f'<div class="flow">{"".join(out)}</div>'
 
 
 def cards(d, th):
     items = "".join(f'<div class="card" style="{vars_(c.get("color"))}">{badge(c.get("icon"))}'
-                    f'<div class="t">{esc(c["title"])}</div><div class="d">{esc(c.get("desc"))}</div>{ex(c)}</div>'
+                    f'<div class="t">{title_html(c["title"])}</div><div class="d">{title_html(c.get("desc"))}</div>{ex(c)}</div>'
                     for c in d["cards"])
     return f'<div class="grid" style="grid-template-columns:repeat({d.get("columns", 3)},1fr)">{items}</div>'
 
 
 def compare(d, th):
     def panel(side, cls, mark):
-        lis = "".join(f"<li><i>{mark}</i><span>{esc(x)}</span></li>" for x in side["items"])
+        lis = "".join(f"<li><i>{mark}</i><span>{title_html(x)}</span></li>" for x in side["items"])
         return f'<div class="panel {cls}"><h2>{esc(side["title"])}</h2><ul>{lis}</ul></div>'
     if d.get("tone") == "neutral":
         left, right = panel(d["left"], "neu1", "•"), panel(d["right"], "neu2", "•")
@@ -215,7 +215,7 @@ def matrix(d, th):
 
     def cell(k):
         return (f'<div class="card cell" style="{vars_(k.get("color"))}">{badge(k.get("icon"))}'
-                f'<div class="t">{esc(k["title"])}</div><div class="d">{esc(k.get("desc"))}</div>{ex(k)}</div>')
+                f'<div class="t">{title_html(k["title"])}</div><div class="d">{title_html(k.get("desc"))}</div>{ex(k)}</div>')
     return (f'<div class="mx"><div></div><div class="ax">{esc(x[0])}</div><div class="ax">{esc(x[1])}</div>'
             f'<div class="ax">{esc(y[0])}</div>{cell(c[0])}{cell(c[1])}<div class="ax">{esc(y[1])}</div>{cell(c[2])}{cell(c[3])}</div>')
 
@@ -237,7 +237,7 @@ def triple(d, th):
 
 def stack(d, th):
     rows = "".join(f'<div class="layer" style="{vars_(l.get("color"))}">{badge(l.get("icon"))}'
-                   f'<div class="t">{esc(l["title"])}</div><div class="d">{esc(l.get("desc"))}</div>{ex(l)}</div>'
+                   f'<div class="t">{title_html(l["title"])}</div><div class="d">{title_html(l.get("desc"))}</div>{ex(l)}</div>'
                    for l in d["layers"])
     return f'<div class="stack">{rows}</div>'
 
@@ -455,7 +455,7 @@ def sankey(d, th):
 def timeline(d, th):
     ev = d["events"]
     cards_ = "".join(f'<div class="ev" style="{vars_(e.get("color"))}"><div class="dt">{esc(e["date"])}</div><div class="pin"></div>'
-                     f'<div class="card"><div class="t">{esc(e["title"])}</div><div class="d">{esc(e.get("desc"))}</div>{ex(e)}</div></div>'
+                     f'<div class="card"><div class="t">{title_html(e["title"])}</div><div class="d">{title_html(e.get("desc"))}</div>{ex(e)}</div></div>'
                      for e in ev)
     p2, s2 = pal(th.get("primary"), "indigo")[1], pal(th.get("secondary"), "cyan")[1]
     return (f'<style>{VIZ_CSS}</style><div class="tl" style="--p2:{p2};--s2:{s2};grid-template-columns:repeat({len(ev)},1fr)">'
@@ -570,7 +570,7 @@ h1 em {{ -webkit-background-clip: border-box; background: linear-gradient(transp
   font-family: 'GaeguL','Gaegu'; font-weight: 700; letter-spacing: -0.09em; word-spacing: 0.08em; font-size: 23px; line-height: 1.35; color: {INK}; white-space: pre-line; }}
 .msg.r .tx {{ background: #FEF08A; }}
 /* 형광펜: 그림 속 *핵심 키워드* (표준안 4-3) */
-.bb em, .msg .tx em, .qs .d em, .chip span em, .cx em, .rw em {{ font-style: normal; font-weight: 700; color: {INK};
+.bb em, .msg .tx em, .qs .d em, .chip span em, .cx em, .rw em, .d em, .t em, .ex em, .panel li em, .note em, .sub em, .sx em {{ font-style: normal; font-weight: 700; color: {INK};
   background: linear-gradient(100deg, transparent 2%, #FDE047 4%, #FDE047 96%, transparent 98%) 0 72% / 100% 58% no-repeat; padding: 0 3px; border-radius: 3px; }}
 .msg.r .tx em, .bb.r em {{ background: linear-gradient(100deg, transparent 2%, #FB923C 4%, #FB923C 96%, transparent 98%) 0 72% / 100% 58% no-repeat; }}
 .cap em {{ font-style: normal; background: linear-gradient(transparent 50%, #FFFFFF 50%, #FFFFFF 92%, transparent 92%); padding: 0 3px; }}
@@ -659,17 +659,17 @@ def atlas(d, th):
     side = [(2, 1), (2, 3)]
     cells = []
     for (r, c), g in zip(pos, d["regions"]):
-        chips = "".join(f'<div class="chip"><b>{esc(t["name"])}</b><span>{esc(t.get("desc", ""))}</span></div>' for t in g["tools"])
+        chips = "".join(f'<div class="chip"><b>{esc(t["name"])}</b><span>{title_html(t.get("desc", ""))}</span></div>' for t in g["tools"])
         tag = f'<span class="pg">{esc(g["page"])}</span>' if g.get("page") else ""
         cells.append(f'<div class="rg" style="grid-row:{r};grid-column:{c};{vars_(g.get("color"))}">'
                      f'<div class="rh"><span class="ri">{esc(g["icon"])}</span><span class="rt">{esc(g["title"])}</span>{tag}</div>'
-                     f'<div class="rw">{esc(g.get("when", ""))}</div><div class="chips">{chips}</div></div>')
+                     f'<div class="rw">{title_html(g.get("when", ""))}</div><div class="chips">{chips}</div></div>')
     for (r, c), s_ in zip(side, d.get("sides", [])):
         cells.append(f'<div class="sd" style="grid-row:{r};grid-column:{c};{vars_(s_.get("color"), "amber")}">'
-                     f'<div class="si">{esc(s_["icon"])}</div><div class="st">{esc(s_["title"])}</div><div class="sx">{esc(s_.get("desc", ""))}</div></div>')
+                     f'<div class="si">{esc(s_["icon"])}</div><div class="st">{esc(s_["title"])}</div><div class="sx">{title_html(s_.get("desc", ""))}</div></div>')
     ce = d.get("center", {})
     cells.append(f'<div class="ctr" style="grid-row:2;grid-column:2"><div class="cmp">🧭</div><div class="ct">{esc(ce.get("title", "출발"))}</div>'
-                 f'<div class="cx">{esc(ce.get("desc", ""))}</div></div>')
+                 f'<div class="cx">{title_html(ce.get("desc", ""))}</div></div>')
     lines = "".join(f'<line x1="150" y1="150" x2="{x}" y2="{y}"/>' for x, y in
                     [(50, 40), (150, 40), (250, 40), (50, 260), (150, 260), (250, 260), (40, 150), (260, 150)])
     css_ = f"""<style>
@@ -827,14 +827,14 @@ LAYOUTS = {"flow": flow, "cards": cards, "compare": compare, "matrix": matrix,
 
 def title_html(t: str) -> str:
     # *강조* 표기를 그라데이션 강조로
-    parts = esc(t).split("*")
-    return "".join(f"<em>{p}</em>" if i % 2 else p for i, p in enumerate(parts))
+    # 별표가 붙어 나오는 마스킹 예(010-****-5678)는 강조로 바꾸지 않음
+    return re.sub(r"(?<!\*)\*([^*\s](?:[^*]*[^*\s])?)\*(?!\*)", r"<em>\1</em>", esc(t or ""))
 
 
 def page(d: dict, th: dict) -> str:
     kicker = d.get("kicker") or th.get("book", "")
-    sub = f'<div class="sub">{esc(d["subtitle"])}</div>' if d.get("subtitle") else ""
-    note = (f'<div class="note"><span class="ic">💡</span><span>{esc(d["note"])}</span></div>' if d.get("note") else "")
+    sub = f'<div class="sub">{title_html(d["subtitle"])}</div>' if d.get("subtitle") else ""
+    note = (f'<div class="note"><span class="ic">💡</span><span>{title_html(d["note"])}</span></div>' if d.get("note") else "")
     foot = f'<div class="foot"><span>{esc(th.get("book", ""))}</span><span>{esc(th.get("site", "wikidocs.net"))}</span></div>'
     mark = d.get("mark")
     if mark is None:

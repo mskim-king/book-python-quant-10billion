@@ -16,7 +16,7 @@ FUN = {"comic", "chat", "quest", "atlas"}
 DEFAULT = {
     "levels": {"I1": "error", "I2": "warn", "I3": "error", "I4": "error", "I5": "warn",
                "I6": "warn", "I7": "warn", "M1": "error", "M2": "warn", "M3": "warn",
-               "M4": "warn", "M5": "error"},
+               "M4": "warn", "M5": "error", "I8": "warn"},
     "exempt": {"I1": ["appendix"], "I2": ["chapter", "appendix"]},
     "extra_allowed_images": [],
 }
@@ -24,10 +24,12 @@ DESC = {
     "I1": "본문 페이지에 그림이 없음", "I2": "만화형 그림(comic·chat·quest·atlas)이 없음",
     "I3": "그림 파일이 assets/ 에 없음", "I4": "대체 텍스트(![…])가 비어 있음",
     "I5": "diagrams.yaml 에 정의되지 않은 그림", "I6": "사진 아래 출처 줄 없음",
-    "I7": "파일 이름 규칙(4-1) 위반", "M1": "$$ 블록 수식의 짝이 맞지 않음",
+    "I7": "파일 이름 규칙(4-1) 위반", "I8": "그림의 제목·본문에 형광펜(*핵심 키워드*)이 없음", "M1": "$$ 블록 수식의 짝이 맞지 않음",
     "M2": "인라인 수식에 공백 ($ x $)", "M3": "블록 수식 앞뒤에 설명 문장이 없음",
     "M4": "블록 수식 근처에 4단 구성(① 말로·③ 숫자로)이 없음", "M5": "④ 코드로에 적은 code/ 파일이 없음",
 }
+HL = re.compile(r"(?<!\*)\*[^*\s](?:[^*]*[^*\s])?\*(?!\*)")
+NO_HL: set = set()
 IMG = re.compile(r"!\[([^\]]*)\]\(\.\./assets/([^)\s]+)\)")
 NAME_OK = re.compile(r"^(ch\d{2}-|p\d{2}(-\d+)?-|photo-|intro-comic\.|cover\.|tools/)")
 
@@ -50,7 +52,13 @@ def load_layouts() -> dict:
     if not p.exists():
         return {}
     data = yaml.safe_load(p.read_text(encoding="utf-8")) or {}
-    return {d["file"]: d.get("layout", "") for d in data.get("diagrams", []) if isinstance(d, dict) and "file" in d}
+    items = [d for d in data.get("diagrams", []) if isinstance(d, dict) and "file" in d]
+    for d in items:
+        title = str(d.get("title", ""))
+        body = yaml.safe_dump({k: v for k, v in d.items() if k not in ("title", "file", "kicker")}, allow_unicode=True)
+        if not (HL.search(title) and HL.search(body)):
+            NO_HL.add(d["file"])
+    return {d["file"]: d.get("layout", "") for d in items}
 
 
 def page_kind(name: str) -> str:
@@ -92,6 +100,8 @@ def check_page(path: Path, layouts: dict, rules: dict) -> tuple[str, list[tuple[
             add("I5", f)
         if not NAME_OK.match(f):
             add("I7", f)
+        if f in NO_HL:
+            add("I8", f)
     for i, ln in enumerate(lines):
         m = IMG.search(ln)
         if m and m.group(2).startswith("photo-"):
