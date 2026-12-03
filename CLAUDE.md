@@ -7,6 +7,7 @@
 - 페이지 본문에 H1(`# 제목`)을 쓰지 않습니다. 제목은 `TOC.md` 에서 가져옵니다. 본문은 `##` 부터.
 - 이미지는 `assets/` 에 두고 페이지에서는 `![설명](../assets/파일.png)`, README 에서는 `./assets/` 로 참조합니다.
 - 설명 이미지는 `tools/diagrams.yaml` 수정 후 `python tools/build_diagrams.py` 로 생성(직접 그린 PNG 를 덮어쓰지 말 것).
+- 이미지·수식은 `_관리/이미지_수식_표준안.md` 를 따릅니다: 본문 페이지마다 만화형 그림 1개 이상, 필요하면 설명 그림·차트 추가, 수식은 '말 → $$식$$ → 숫자 → 코드' 4단 구성. `python generate.py` 가 `tools/check_images.py` 로 점검하고 결과를 `_관리/이미지_점검.md` 에 남깁니다.
 - 위키독스 전용 문법: `[[TIP]]…[[/TIP]]`(팁 상자), `[[TIP("제목")]]`, `[[SubPages]]`(하위 페이지 목록), `[TOC]`(페이지 내 목차). 자세한 스타일은 `_관리/스타일가이드.md`.
 - `TOC.md`·`README.md`·`_관리/진행현황.md` 는 `generate.py` 가 만듭니다. 직접 고치지 말고 `structure.yaml` 수정 후 `python generate.py` 실행.
 - TOC 에 없는 파일은 위키독스에 나오지 않습니다. 상태가 '작성 중'인 페이지는 TOC 에서 자동 제외됩니다.

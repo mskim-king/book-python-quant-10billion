@@ -244,6 +244,11 @@ def main() -> None:
     if xl.exists():
         import subprocess, sys
         subprocess.run([sys.executable, str(xl)] + (["--check"] if args.check else []), check=False)
+    # 이미지·수식 표준안 점검 (_관리/이미지_수식_표준안.md, 결과는 _관리/이미지_점검.md)
+    ci = ROOT / "tools" / "check_images.py"
+    if ci.exists():
+        import subprocess, sys
+        subprocess.run([sys.executable, str(ci), "--quiet"], check=False)
 
 
 if __name__ == "__main__":
