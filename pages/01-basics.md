@@ -2,6 +2,8 @@
 
 ![퀀트 투자는 규칙으로 투자합니다](../assets/ch01-quant-loop.png)
 
+!["촉" 대신 규칙으로 투자를 시작하려면 — 만화](../assets/ch01-comic-intro.png)
+
 ## 이 장의 구성
 
 [[SubPages]]

@@ -2831,3 +2831,249 @@ diagrams:
       - {who: 🐣, side: left, text: '이렇게 하면 손실이 아예 안 나요?'}
       - {who: 🐢, side: right, text: '아니, 막는 게 아니라 *줄이는* 거야. 이 예에서도 −47.2% 낙폭이 있었어.'}
     note: 가상 데이터 결과입니다 — 과거 성과가 미래 수익을 보장하지 않습니다
+
+  # ---------- 장 소개 만화 (01~09장, 부록) ----------
+  - file: ch01-comic-intro.png
+    kicker: 01장 · 퀀트 기초
+    layout: comic
+    columns: 2
+    title: '"촉" 대신 *규칙*으로 투자를 시작하려면 — 4컷'
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 🤔 📏 🔁
+      bubbles:
+      - {who: 🐥, side: left, text: '퀀트 투자가 정확히 뭐예요?'}
+      - {who: 🐢, side: right, text: '감 대신 *정해 둔 규칙*으로 사고파는 투자야. (01-1)'}
+      caption: 01-1 · 퀀트 투자란
+    - color: emerald
+      scene: 📈 🧮 🔢
+      bubbles:
+      - {who: 🐥, side: left, text: '10%씩 3년이면 30% 맞죠?'}
+      - {who: 🐢, side: right, text: '복리는 다르게 계산해. *수익률 계산*부터 정확히 하자. (01-2)'}
+      caption: 01-2 · 수익률 계산
+    - color: red
+      sfx: 출렁!
+      scene: 📉 🎢 ⚖️
+      bubbles:
+      - {who: 🐥, side: left, text: '수익률만 높으면 좋은 거 아니에요?'}
+      - {who: 🐢, side: right, text: '얼마나 출렁였는지도 봐야 해. *변동성·MDD·샤프지수*로 위험을 재. (01-3)'}
+      caption: 01-3 · 위험 측정
+    - color: teal
+      scene: 💻 🐍 ✅
+      bubbles:
+      - {who: 🐥, side: left, text: '그럼 바로 시작해요!'}
+      - {who: 🐢, side: right, text: '먼저 *파이썬 분석 환경*부터 만들자. (01-4)'}
+      caption: 01-4 · 분석 환경
+    note: 이 책의 내용은 투자 권유가 아니며, 과거 성과가 미래를 보장하지 않습니다
+
+  - file: ch02-chat-intro.png
+    kicker: 02장 · 데이터 수집·정제
+    layout: chat
+    title: 전략보다 먼저 *데이터*입니다
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 대화)
+    chat_title: 💬 투자 스터디방
+    messages:
+    - {name: 초보 민호, avatar: 🐥, text: '전략 짜고 싶은데 데이터는 어디서 받아요?'}
+    - {name: 멘토 수진, avatar: 🐢, side: right, text: '국내·해외 *데이터 소스*부터 알아 두자. 주가와 재무제표를 받는 법도 따로 있어. (02-1~02-3)'}
+    - {name: 초보 민호, avatar: 🐥, text: '받은 데이터 그대로 쓰면 되죠?'}
+    - {name: 멘토 수진, avatar: 🐢, side: right, text: '아니. *결측치, 수정주가, 상장폐지*를 처리하지 않으면 결과가 틀어져. (02-4)'}
+    - {name: 초보 민호, avatar: 🐥, text: '매번 다시 받아야 하나요?'}
+    - {name: 멘토 수진, avatar: 🐢, side: right, text: '한 번 받은 건 *잘 저장하고 관리*해 두면 돼. (02-5)'}
+    note: 데이터가 틀리면 아무리 좋은 전략도 틀린 답을 냅니다
+
+  - file: ch03-comic-intro.png
+    kicker: 03장 · 팩터 투자
+    layout: comic
+    columns: 2
+    title: 주식을 고르는 *네 가지 잣대* — 4컷
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 📏 🏷️ 📊
+      bubbles:
+      - {who: 🐥, side: left, text: '팩터가 뭐예요?'}
+      - {who: 🐢, side: right, text: '주식을 고르는 *공통된 잣대*야. 수익의 원인을 설명하지. (03-1)'}
+      caption: 03-1 · 팩터란
+    - color: emerald
+      scene: 💰 🚀 🏅
+      bubbles:
+      - {who: 🐥, side: left, text: '어떤 잣대가 있어요?'}
+      - {who: 🐢, side: right, text: '*가치·모멘텀·퀄리티*. 싼지, 오르는 중인지, 탄탄한지를 봐. (03-2~03-4)'}
+      caption: 03-2~03-4 · 가치·모멘텀·퀄리티
+    - color: teal
+      scene: 🐢 🌊 🛡️
+      bubbles:
+      - {who: 🐥, side: left, text: '덜 출렁이는 주식도 잣대가 돼요?'}
+      - {who: 🐢, side: right, text: '응, *저변동성* 팩터야. (03-5)'}
+      caption: 03-5 · 저변동성
+    - color: amber
+      sfx: 결합!
+      scene: 🧩 🧩 ✅
+      bubbles:
+      - {who: 🐥, side: left, text: '하나만 고르면 돼요?'}
+      - {who: 🐢, side: right, text: '여러 팩터를 *함께 결합*하면 한쪽이 부진할 때 보완돼. (03-6)'}
+      caption: 03-6 · 멀티팩터
+    note: 팩터의 과거 성과가 미래 수익을 보장하지 않습니다
+
+  - file: ch04-chat-intro.png
+    kicker: 04장 · 전략
+    layout: chat
+    title: 전략마다 *베팅하는 것*이 다릅니다
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 대화)
+    chat_title: 💬 투자 스터디방
+    messages:
+    - {name: 초보 민호, avatar: 🐥, text: '전략이 너무 많아요. 뭐가 달라요?'}
+    - {name: 멘토 수진, avatar: 🐢, side: right, text: '오르는 건 계속 오른다에 거는 *추세추종*, 너무 벗어나면 돌아온다에 거는 *평균회귀*. (04-1, 04-2)'}
+    - {name: 초보 민호, avatar: 🐥, text: '두 종목을 같이 보는 전략도 있던데요?'}
+    - {name: 멘토 수진, avatar: 🐢, side: right, text: '*페어 트레이딩*이야. 함께 움직이던 두 종목의 차이가 벌어질 때를 봐. (04-3)'}
+    - {name: 초보 민호, avatar: 🐥, text: '종목 말고 자산을 나누는 방법은요?'}
+    - {name: 멘토 수진, avatar: 🐢, side: right, text: '주식·채권 등을 나눠 담는 *자산배분 전략*. 모두 코드로 직접 만들어 볼 거야. (04-4)'}
+    note: 어떤 전략도 모든 시장에서 통하지는 않습니다 — 무엇에 베팅하는지 먼저 이해하세요
+
+  - file: ch05-comic-intro.png
+    kicker: 05장 · 백테스트와 편향
+    layout: comic
+    columns: 2
+    title: 백테스트 수익률이 *너무 좋으면* 의심부터 — 4컷
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 이야기)
+    panels:
+    - color: emerald
+      scene: ⚙️ 📜 📈
+      bubbles:
+      - {who: 🐥, side: left, text: '전략이 과거에 잘 됐는지 어떻게 확인해요?'}
+      - {who: 🐢, side: right, text: '*백테스트 엔진*을 직접 만들어 돌려 보자. (05-1)'}
+      caption: 05-1 · 백테스트 엔진
+    - color: amber
+      scene: 🧾 💸 📉
+      bubbles:
+      - {who: 🐥, side: left, text: '수수료는 빼도 되죠? 작잖아요.'}
+      - {who: 🐢, side: right, text: '자주 사고팔면 *거래비용과 슬리피지*가 수익을 크게 깎아. (05-2)'}
+      caption: 05-2 · 거래비용
+    - color: red
+      sfx: 함정!
+      scene: 👻 🔮 ⚠️
+      bubbles:
+      - {who: 🐥, side: left, text: '지금 있는 종목들로만 테스트했어요.'}
+      - {who: 🐢, side: right, text: '사라진 종목을 빼면 *생존편향*, 미래 정보를 쓰면 *미래참조편향*이야. (05-3)'}
+      caption: 05-3 · 편향
+    - color: indigo
+      scene: 🎛️ 🔬 ✅
+      bubbles:
+      - {who: 🐥, side: left, text: '변수를 이리저리 바꿨더니 수익률이 엄청 좋아졌어요!'}
+      - {who: 🐢, side: right, text: '그게 *과최적화*야. 처음 보는 기간으로 검증해야 해. (05-4)'}
+      caption: 05-4 · 과최적화와 검증
+    note: 백테스트는 과거의 기록일 뿐, 미래 수익을 보장하지 않습니다
+
+  - file: ch06-chat-intro.png
+    kicker: 06장 · 포트폴리오·리스크 관리
+    layout: chat
+    title: 많이 버는 것보다 *오래 살아남기*
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 대화)
+    chat_title: 💬 투자 스터디방
+    messages:
+    - {name: 초보 민호, avatar: 🐥, text: '좋은 종목을 골랐어요. 이제 얼마씩 담아요?'}
+    - {name: 멘토 수진, avatar: 🐢, side: right, text: '그게 *비중 결정*이야. 동일비중·변동성 역가중·최소분산 세 가지를 비교해 보자. (06-1)'}
+    - {name: 초보 민호, avatar: 🐥, text: '시간이 지나니까 비중이 처음과 달라졌어요.'}
+    - {name: 멘토 수진, avatar: 🐢, side: right, text: '정해 둔 비중으로 되돌리는 게 *리밸런싱*. (06-2)'}
+    - {name: 초보 민호, avatar: 🐥, text: '크게 잃으면 어떡해요?'}
+    - {name: 멘토 수진, avatar: 🐢, side: right, text: '-50%를 메우려면 +100%가 필요해. 그래서 *낙폭 관리와 포지션 사이징*이 먼저야. (06-3)'}
+    note: 리스크 관리는 수익을 늘리는 기술이 아니라 시장에 오래 남는 기술입니다
+
+  - file: ch07-comic-intro.png
+    kicker: 07장 · 자동매매
+    layout: comic
+    columns: 2
+    title: 자동매매는 *안전장치*가 먼저 — 4컷
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 🏦 🔌 💻
+      bubbles:
+      - {who: 🐥, side: left, text: '규칙대로 컴퓨터가 주문하게 하고 싶어요.'}
+      - {who: 🐢, side: right, text: '먼저 *증권사 API*에 연결해야 해. 모의투자로 시작하자. (07-1)'}
+      caption: 07-1 · 증권사 API
+    - color: teal
+      scene: ⏰ 📋 🔁
+      bubbles:
+      - {who: 🐥, side: left, text: '언제 주문을 내요?'}
+      - {who: 🐢, side: right, text: '장 시간에 맞춰 *주문 스케줄*을 정해 두는 거야. (07-2)'}
+      caption: 07-2 · 주문 스케줄링
+    - color: red
+      sfx: 삐용!
+      scene: 🚨 🔁 😱
+      bubbles:
+      - {who: 🐥, side: left, text: '오류로 같은 주문이 열 번 나가면요?'}
+      - {who: 🐢, side: right, text: '그래서 *모니터링과 장애 대응*이 꼭 필요해. (07-3)'}
+      caption: 07-3 · 모니터링
+    - color: emerald
+      scene: 🧑‍💻 🛑 ✅
+      bubbles:
+      - {who: 🐥, side: left, text: '켜 두고 잊어도 되죠?'}
+      - {who: 🐢, side: right, text: '아니. 주문 한도와 *킬 스위치*(멈춤 장치)를 두고 사람이 계속 지켜봐야 해.'}
+      caption: 원칙 · 사람이 지켜보기
+    note: 대화는 이해를 돕기 위한 가상의 장면이며, 실제 매매 손익의 책임은 투자자에게 있습니다
+
+  - file: ch08-chat-intro.png
+    kicker: 08장 · AI 퀀트
+    layout: chat
+    title: AI는 *도우미*, 판단은 사람이
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 대화)
+    chat_title: 💬 투자 스터디방
+    messages:
+    - {name: 초보 민호, avatar: 🐥, text: 'AI한테 전략 코드를 짜 달라고 해도 돼요?'}
+    - {name: 멘토 수진, avatar: 🐢, side: right, text: '돼. 다만 *프롬프트를 구체적으로* 쓰고, 나온 코드는 꼭 검증해. (08-1)'}
+    - {name: 초보 민호, avatar: 🐥, text: '뉴스나 공시도 AI가 읽어 줄 수 있어요?'}
+    - {name: 멘토 수진, avatar: 🐢, side: right, text: '응. *LLM으로 뉴스·공시를 분석*해 신호로 바꾸는 법을 볼 거야. (08-2)'}
+    - {name: 초보 민호, avatar: 🐥, text: '머신러닝으로 팩터도 만들어요?'}
+    - {name: 멘토 수진, avatar: 🐢, side: right, text: '*머신러닝 팩터*도 다뤄. 대신 과최적화를 특히 조심해야 해. (08-3)'}
+    note: AI가 만든 결과도 백테스트·편향 점검(05장)을 똑같이 거칩니다
+
+  - file: ch09-comic-intro.png
+    kicker: 09장 · 금융 지식그래프
+    layout: comic
+    columns: 2
+    title: 기업 사이의 *관계*에서 투자 아이디어를 — 4컷
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 🏢 🔗 🏭
+      bubbles:
+      - {who: 🐥, side: left, text: '지식그래프가 투자랑 무슨 상관이에요?'}
+      - {who: 🐢, side: right, text: '기업·산업·공급망 *관계*를 그래프로 표현하는 거야. (09-1)'}
+      caption: 09-1 · 금융 지식그래프 개요
+    - color: amber
+      scene: 📰 🏭 ❓
+      bubbles:
+      - {who: 🐥, side: left, text: '고객사 실적이 좋다는 뉴스가 나왔어요.'}
+      - {who: 🐢, side: right, text: '그럼 그 회사에 *납품하는 공급사*에도 영향이 있을 수 있겠지?'}
+      caption: 질문 · 관계를 따라가기
+    - color: teal
+      sfx: 연결!
+      scene: 🕸️ 📊 🧮
+      bubbles:
+      - {who: 🐥, side: left, text: '그걸 숫자로 만들 수 있어요?'}
+      - {who: 🐢, side: right, text: '*공급망 관계로 팩터*를 만들어 볼 거야. (09-2)'}
+      caption: 09-2 · 공급망 팩터
+    - color: emerald
+      scene: 🔬 ⚖️ ✅
+      bubbles:
+      - {who: 🐥, side: left, text: '그럼 바로 매매하면 되죠?'}
+      - {who: 🐢, side: right, text: '아니. 다른 팩터처럼 *백테스트와 편향 점검*부터 해.'}
+      caption: 원칙 · 검증 먼저
+    note: 대화는 이해를 돕기 위한 가상의 장면입니다 — 투자 권유가 아닙니다
+
+  - file: ch90-chat-intro.png
+    kicker: 90 · 부록
+    layout: chat
+    title: 막힐 때 펼쳐 보는 *부록*
+    subtitle: 부록 활용법 (가상의 대화)
+    chat_title: 💬 투자 스터디방
+    messages:
+    - {name: 초보 민호, avatar: 🐥, text: '본문 코드를 한 번에 모아 보고 싶어요.'}
+    - {name: 멘토 수진, avatar: 🐢, side: right, text: '*코드 모음 안내*에 장별 파일이 정리돼 있어. (90-1)'}
+    - {name: 초보 민호, avatar: 🐥, text: 'MDD, 슬리피지… 용어가 자꾸 헷갈려요.'}
+    - {name: 멘토 수진, avatar: 🐢, side: right, text: '*용어집*에서 바로 찾아 봐. (90-2)'}
+    - {name: 초보 민호, avatar: 🐥, text: '더 깊이 공부하려면요?'}
+    - {name: 멘토 수진, avatar: 🐢, side: right, text: '*참고자료*에 출처와 더 읽을거리를 모아 뒀어. (90-3)'}
+    note: 본문을 읽다가 막히면 부록부터 펼쳐 보세요
