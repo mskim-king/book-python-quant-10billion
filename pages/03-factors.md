@@ -4,6 +4,8 @@
 
 ![대표 팩터의 성격 비교](../assets/p03-factor-radar.png)
 
+![주식을 고르는 네 가지 잣대 — 만화](../assets/ch03-comic-intro.png)
+
 ## 이 장의 구성
 
 [[SubPages]]

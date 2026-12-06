@@ -2,6 +2,8 @@
 
 ![데이터 파이프라인](../assets/ch02-data-pipeline.png)
 
+![전략보다 먼저 데이터입니다 — 채팅](../assets/ch02-chat-intro.png)
+
 ## 이 장의 구성
 
 [[SubPages]]

@@ -2,6 +2,8 @@
 
 ![전략은 무엇에 베팅하는가](../assets/ch04-strategies.png)
 
+![전략마다 베팅하는 것이 다릅니다 — 채팅](../assets/ch04-chat-intro.png)
+
 ## 이 장의 구성
 
 [[SubPages]]

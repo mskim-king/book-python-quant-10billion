@@ -2,6 +2,8 @@
 
 ![자동매매 운영 흐름](../assets/ch07-auto-trading.png)
 
+![자동매매는 안전장치가 먼저 — 만화](../assets/ch07-comic-intro.png)
+
 ## 이 장의 구성
 
 [[SubPages]]
