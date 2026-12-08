@@ -120,6 +120,15 @@ chapters:
       - { slug: index-to-orders, title: 예측 지수에서 주문까지, tags: [예측, 자동매매], template: code }
       - { slug: pnl-flow,      title: 수익까지의 흐름과 사후 점검, tags: [예측, 성과], template: code }
 
+  - id: "11"
+    slug: public-series
+    title: "실전 연재: 공개 데이터로 시장 예측 검증하기"
+    summary: 10장의 흐름을 한국은행 ECOS·지정학 위험 지수 같은 실제 공개 데이터에 적용해, 데이터 수집부터 표본 밖 검증·모의 운용까지 3편으로 따라갑니다.
+    pages:
+      - { slug: public-data,  title: "1편: 공개 데이터 받기와 시점 맞추기", tags: [실전, 데이터], template: code }
+      - { slug: public-oos,   title: "2편: 실제 데이터 표본 밖 검증", tags: [실전, 검증], template: code }
+      - { slug: paper-run,    title: "3편: 모의 운용과 결론", tags: [실전, 운용], template: code }
+
   - id: "90"
     slug: appendix
     title: 부록
