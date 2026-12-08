@@ -67,3 +67,50 @@ def make_assets(days: int = 1260, seed: int = 21) -> pd.DataFrame:
     mu = np.array([0.07, 0.03, 0.04]) / 252
     r = rng.multivariate_normal(mu, cov, days)
     return pd.DataFrame(100 * np.exp(np.cumsum(r, axis=0)), index=dates, columns=["주식", "채권", "금"]).round(2)
+
+
+def make_alt_data(n: int = 40, months: int = 96, seed: int = 31):
+    """10장 실습용: 가상 종목 n개의 월 수익률과 '외부 데이터' 신호 (실제 시장 아님).
+
+    정답(가정)을 미리 심어 두고, 검증 절차가 그 정답을 찾아내는지 확인하는 용도입니다.
+      - 종목별 신호: 공시 서프라이즈(분기마다 1/3씩 발표, 다음 달까지 반응이 이어짐),
+        고객사 수익률(다음 달 공급사에 전이), 원자재 민감도 × 원자재 가격 변화(천천히 반영),
+        소문 점수(효과 없음)
+      - 시장 신호: 해외지수 수익률(같은 달 연동 + 다음 달 약한 전이), 원자재 가격 변화,
+        투자자예탁금 증가율(같은 달 시장과 함께 움직일 뿐 예측력 없음),
+        심리지수(과열 뒤 다음 달 약세), 정세위험지수(급등한 달 시장 약세)
+    반환: rets(월×종목), stock(신호 이름 → 월×종목 표), macro(월×지표 표), sens(종목별 원자재 민감도)
+    """
+    rng = np.random.default_rng(seed)
+    names = [f"S{i:02d}" for i in range(1, n + 1)]
+    dates = pd.date_range("2018-01-31", periods=months, freq="ME")
+    beta = rng.uniform(0.7, 1.3, n)
+    sens = rng.uniform(-1, 1, n)                     # 원자재 민감도(가정)
+    idio = rng.uniform(0.06, 0.11, n)                # 종목 고유 변동성(월)
+    f = rng.normal(0.007, 0.04, months)              # 해외지수 월 수익률
+    c = rng.normal(0.0, 0.06, months)                # 원자재 가격 월 변화율
+    g_shock = rng.normal(0, 8, months) + 40 * (rng.random(months) < 0.06)
+    m = np.zeros(months); s = np.zeros(months); g = np.zeros(months); d = np.zeros(months)
+    for t in range(months):
+        g[t] = 100 + (0.7 * (g[t - 1] - 100) if t else 0) + g_shock[t]
+        m[t] = (0.005 + 0.6 * (f[t] - 0.007) + (0.15 * f[t - 1] if t else 0)
+                - (0.0006 * (s[t - 1] - 100) if t else 0) - 0.0008 * g_shock[t]
+                + rng.normal(0, 0.03))
+        s[t] = 100 + (0.6 * (s[t - 1] - 100) if t else 0) + 120 * m[t] + rng.normal(0, 3)
+        d[t] = 0.01 + 0.5 * m[t] + rng.normal(0, 0.015)
+    announce = (np.arange(months)[:, None] + np.arange(n)[None, :]) % 3 == 0
+    surprise = np.where(announce, rng.normal(0, 1, (months, n)), 0.0)
+    cust = 0.8 * m[:, None] + rng.normal(0, 0.06, (months, n))
+    rumor = rng.normal(0, 1, (months, n))
+    rets = np.zeros((months, n))
+    for t in range(months):
+        rets[t] = beta * m[t] + 0.02 * surprise[t] + 0.3 * sens * c[t] + rng.normal(0, idio)
+        if t:
+            rets[t] += (0.006 * surprise[t - 1] + 0.10 * (cust[t - 1] - cust[t - 1].mean())
+                        + 0.12 * sens * c[t - 1])
+    frame = lambda a: pd.DataFrame(a, index=dates, columns=names)
+    stock = {"공시서프라이즈": frame(surprise.round(3)), "고객사수익률": frame(cust.round(4)),
+             "원자재연동": frame(sens[None, :] * c[:, None]), "소문점수": frame(rumor.round(3))}
+    macro = pd.DataFrame({"해외지수": f, "원자재": c, "예탁금증가율": d, "심리지수": s,
+                          "정세위험": g, "시장수익률": m}, index=dates).round(4)
+    return frame(rets.round(4)), stock, macro, pd.Series(sens.round(3), index=names)
