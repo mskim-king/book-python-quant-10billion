@@ -108,6 +108,18 @@ chapters:
       - { slug: overview,      title: 금융 지식그래프 개요, tags: [지식그래프], see_also: ["LLM × 온톨로지 — 지식그래프"] }
       - { slug: supply-chain,  title: 공급망 관계로 팩터 만들기, tags: [지식그래프, 팩터] }
 
+  - id: "10"
+    slug: forecast
+    title: 예측 고도화와 수익까지의 흐름
+    summary: 해외 지표·원자재·공시·예탁금·거래처·투자 심리·정세 데이터를 신호로 바꾸고, 검증과 개선을 거쳐 예측 지수·자동매매·수익 점검까지 잇습니다.
+    pages:
+      - { slug: alt-data,      title: 외부 데이터 지도와 시점 맞추기, tags: [예측, 데이터], template: code }
+      - { slug: signal-test,   title: 신호 검증 (IC·t값·분위수), tags: [예측, 검증], template: code }
+      - { slug: improve-loop,  title: 성능 개선 루프 (워크포워드·빼 보기·기록), tags: [예측, 검증], template: code }
+      - { slug: forecast-index, title: 예측 지수 만들기, tags: [예측, 지수], template: code }
+      - { slug: index-to-orders, title: 예측 지수에서 주문까지, tags: [예측, 자동매매], template: code }
+      - { slug: pnl-flow,      title: 수익까지의 흐름과 사후 점검, tags: [예측, 성과], template: code }
+
   - id: "90"
     slug: appendix
     title: 부록

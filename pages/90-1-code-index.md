@@ -4,7 +4,7 @@
 **태그**: #부록 #코드
 **작성일**: 2026-11-22
 -->
-> 📅 **최종 확인**: 2026-11-25
+> 📅 **최종 확인**: 2026-12-08
 
 이 책의 예제 코드는 모두 `code/` 폴더에 있고, **numpy·pandas와 파이썬 표준 라이브러리만**으로 실행됩니다. 데이터는 `code/sample_data.py`의 가상 데이터를 쓰므로 인터넷 연결 없이 바로 돌려 볼 수 있습니다.
 
@@ -20,7 +20,7 @@
 
 | 파일 | 내용 | 페이지 |
 |---|---|---|
-| sample_data.py | 가상 데이터: 주가(make_prices), 팩터용 종목(make_universe), 페어(make_pair), 자산(make_assets) | 전체 |
+| sample_data.py | 가상 데이터: 주가(make_prices), 팩터용 종목(make_universe), 페어(make_pair), 자산(make_assets), 외부 데이터 신호(make_alt_data) | 전체 |
 | 01_returns.py | 단순·로그·누적수익률, CAGR | 01-2 |
 | 02_risk.py | 변동성, MDD, 샤프지수 | 01-3 |
 | 03_cleaning.py | 결측치, 수정주가, 생존편향 | 02-4 |
@@ -39,6 +39,12 @@
 | 16_position_sizing.py | 변동성 타기팅 | 06-3 |
 | 17_ml_factor.py | 릿지 회귀 팩터 결합 | 08-3 |
 | 18_supply_chain.py | 공급망 모멘텀 | 09-2 |
+| 19_alt_data_align.py | 외부 데이터 시점 맞추기 (같은 달 vs 다음 달 상관) | 10-1 |
+| 20_signal_test.py | 순위 IC·t값·5분위 차이 신호 검증, 무작위 신호 비교 | 10-2 |
+| 21_improve_loop.py | 워크포워드 실험 비교·빼 보기·보관 구간 시험·실험 기록 | 10-3 |
+| 22_forecast_index.py | 종목 예측 점수·시장 예측 지수(0~100) | 10-4 |
+| 23_index_to_orders.py | 예측 지수 → 주문서 → 주문 전 점검 (DRY_RUN) | 10-5 |
+| 24_pnl_flow.py | 비용 전·후 성과, 수익 흐름, 신호 감시 | 10-6 |
 
 ## 실행 방법
 
