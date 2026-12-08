@@ -45,6 +45,10 @@
 | 22_forecast_index.py | 종목 예측 점수·시장 예측 지수(0~100) | 10-4 |
 | 23_index_to_orders.py | 예측 지수 → 주문서 → 주문 전 점검 (DRY_RUN) | 10-5 |
 | 24_pnl_flow.py | 비용 전·후 성과, 수익 흐름, 신호 감시 | 10-6 |
+| 25_fetch_public_data.py | 한국은행 ECOS·GPR 공개 데이터 내려받기 → `data/public_monthly.csv` (인증키는 환경변수 `ECOS_API_KEY`, xlrd 필요) | 11-1 |
+| 26_public_features.py | 실제 데이터 시점 맞추기와 신호 만들기 | 11-1 |
+| 27_public_oos.py | 실제 데이터 표본 밖 R²·방향 적중률 | 11-2 |
+| 28_public_paper_run.py | 실제 데이터 모의 운용(매수 후 보유·예측 지수·변동성 조절) | 11-3 |
 
 ## 실행 방법
 
@@ -53,6 +57,8 @@ cd code
 pip install -r requirements.txt
 python 05_factors.py
 ```
+
+11장 예제 26~28은 저장해 둔 `code/data/public_monthly.csv`를 읽으므로 인터넷 없이 실행됩니다. 데이터를 새로 받을 때만 25번을 실행합니다.
 
 [[TIP("결과가 책과 다르다면")]]
 

@@ -3497,3 +3497,242 @@ diagrams:
       color: emerald
     source: 'code/24_pnl_flow.py 실행 결과 · 거래비용은 매매금액의 0.3%로 가정'
     note: 백테스트 수익에서 *거래비용*을 빼야 실제에 가깝습니다 — 회전율을 줄이는 것도 개선입니다
+  # ---------- 11장 실전 연재: 공개 데이터로 시장 예측 검증하기 (2026-12) ----------
+  - file: ch11-series-map.png
+    kicker: CHAPTER 11 · 실전 연재
+    layout: flow
+    title: 공개 데이터로 *끝까지* 검증하기 — 3편
+    subtitle: 10장의 흐름을 *실제 데이터*(한국은행 ECOS·GPR)로 다시 돌립니다
+    steps:
+      - { icon: "📥", title: "1편 데이터", desc: "ECOS·GPR 받기\n*CSV로 저장*\n시점 맞추기", color: blue }
+      - { icon: "🧪", title: "2편 검증", desc: "워크포워드\n*표본 밖 R²*\n과거 평균과 비교", color: violet }
+      - { icon: "📒", title: "3편 모의 운용", desc: "예측 지수 vs 보유\nvs *변동성 조절*", color: emerald }
+    note: "실제 코스피 데이터 결과입니다 — 투자 권유가 아니며 과거 성과는 미래 수익을 보장하지 않습니다"
+
+  - file: ch11-chat-intro.png
+    kicker: CHAPTER 11 · 실전 연재
+    layout: chat
+    title: 실제 데이터에서도 *통할까요?*
+    subtitle: 가상 데이터에서 실제 데이터로 (가상의 대화)
+    chat_title: 💬 AI 퀀트방
+    messages:
+    - name: 주니어 서윤
+      avatar: 🐰
+      text: 10장은 정답을 심어 둔 가상 데이터였잖아요. 실제 데이터로도 해 볼 수 있어요?
+    - name: 시니어 태오
+      avatar: 🐻
+      text: 한국은행 *ECOS*와 지정학 위험 지수는 누구나 받을 수 있어. 그걸로 해 보자.
+      side: right
+    - name: 주니어 서윤
+      avatar: 🐰
+      text: 좋은 결과가 나오면 바로 써도 되죠?
+    - name: 시니어 태오
+      avatar: 🐻
+      text: 결과가 나쁘면 *나쁜 대로* 받아들이는 게 이 연재의 목표야.
+      side: right
+    note: 같은 절차를 실제 데이터에 적용하고, 나온 결과를 있는 그대로 기록합니다
+
+  - file: p11-1-comic-data.png
+    kicker: 11-1 · 공개 데이터 받기와 시점 맞추기
+    layout: comic
+    columns: 2
+    title: '*받고, 저장하고, 미루고* — 데이터 준비 4컷'
+    subtitle: 한국은행 ECOS·GPR 월간 자료 (실제 데이터)
+    panels:
+    - color: blue
+      scene: 🐣 🏦 📥
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 'ECOS에서 코스피·미국 주가·유가·환율·*소비자심리*를 받았어요.'
+      - who: 🦊
+        side: right
+        text: '214개월이네. 한 번 받으면 *CSV로 저장*해 두자.'
+      caption: 214개월 × 6개 지표
+    - color: amber
+      scene: 📉 🗓️ ✂️
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '한국 정책불확실성 지수는 *2021년 1월*에서 멈춰 있어요.'
+      - who: 🦊
+        side: right
+        text: '갱신이 멈춘 지표는 이번엔 빼자.'
+      caption: 멈춘 지표는 제외
+    - color: violet
+      scene: 💱 📅 🔍
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '환율이 *평균자료*로 받아졌어요.'
+      - who: 🦊
+        side: right
+        text: '월말 시점이 필요하면 *말일자료*로 바꿔.'
+      caption: 평균 vs 말일
+    - color: emerald
+      scene: ⏩ 🛡️ ✅
+      sfx: 보수적!
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '발표일을 확인 못 한 심리·정세 지표는 *한 달 미루자*.'
+      - who: 🐣
+        side: right
+        text: '모르면 늦게 쓴다, 기억할게요!'
+      caption: 모르면 한 달 미루기
+    note: 실제 데이터는 '갱신 여부·집계 방식·발표 시점' 세 가지부터 확인합니다
+
+  - file: p11-1-corr-bars.png
+    kicker: 11-1 · 공개 데이터 받기와 시점 맞추기
+    layout: chart
+    kind: bar
+    height: 430
+    title: '같은 달 vs *다음 달* 상관 — 실제 코스피'
+    subtitle: 신호와 코스피 월수익률의 상관계수 (2009~2026 *ECOS·GPR 실제 데이터*)
+    categories:
+    - 모멘텀12
+    - 미국주가
+    - 유가
+    - 원달러
+    - 소비자심리
+    - 지정학위험
+    series:
+    - name: 같은 달
+      data: [0.380, 0.413, 0.120, -0.374, -0.091, 0.052]
+      color: slate
+    - name: 다음 달(예측)
+      data: [0.061, -0.115, 0.115, 0.028, -0.083, -0.031]
+      color: violet
+    source: 'code/26_public_features.py 실행 결과 · 다음 달 상관의 t값은 모두 |t| < 2'
+    note: 같은 달에는 크게 움직여도 *다음 달*을 알려 주는 신호는 뚜렷하지 않았습니다
+
+  - file: p11-2-chat-oos.png
+    kicker: 11-2 · 실제 데이터 표본 밖 검증
+    layout: chat
+    title: 신호를 다 넣었더니 *더 나빠졌어요*
+    subtitle: 표본 밖 R² 비교 (실제 데이터 실행 결과)
+    chat_title: 💬 AI 퀀트방
+    messages:
+    - name: 주니어 서윤
+      avatar: 🐰
+      text: 141개월 표본 밖 검증에서 '과거 평균'을 확실히 이긴 신호가 없어요.
+    - name: 시니어 태오
+      avatar: 🐻
+      text: 제일 나은 건?
+      side: right
+    - name: 주니어 서윤
+      avatar: 🐰
+      text: 미국 주가 변화가 *+0.10%*… 거의 0이에요. 6개 다 넣으면 *-12.6%*고요.
+    - name: 시니어 태오
+      avatar: 🐻
+      text: 과거 평균은 의외로 강한 기준이야. 학계에서도 비슷한 결과가 많아.
+      side: right
+    - name: 주니어 서윤
+      avatar: 🐰
+      text: 그럼 이 신호들로 시장 지수를 만들면 안 되겠네요.
+    - name: 시니어 태오
+      avatar: 🐻
+      text: 맞아. *통과 못 하면 운용하지 않는다*도 검증의 결과야 👍
+      side: right
+    note: 표본 밖 R²가 0보다 커야 '과거 평균보다 낫다'고 말할 수 있습니다
+
+  - file: p11-2-oos-bars.png
+    kicker: 11-2 · 실제 데이터 표본 밖 검증
+    layout: chart
+    kind: bar
+    height: 430
+    title: 모델별 *표본 밖 R²* (%)
+    subtitle: 2015-01~2026-09 신호로 다음 달 코스피 예측, 141개월 (*실제 데이터* 실행 결과)
+    categories:
+    - 모멘텀12
+    - 미국주가
+    - 유가
+    - 원달러
+    - 소비자심리
+    - 지정학위험
+    - 전부 OLS
+    - 전부 릿지
+    - 결합 평균
+    unit: '%'
+    highlight: 1
+    series:
+    - name: 표본 밖 R²
+      data: [-8.01, 0.10, -1.18, -1.42, -1.40, -0.69, -12.59, -7.48, -1.17]
+      color: teal
+    source: 'code/27_public_oos.py 실행 결과 · 기준(0%) = 지금까지의 평균 수익률'
+    note: 0보다 큰 막대는 *미국주가 하나*, 그것도 0.10% — 기준을 이긴다고 말하기 어렵습니다
+
+  - file: p11-3-comic-verdict.png
+    kicker: 11-3 · 모의 운용과 결론
+    layout: comic
+    columns: 2
+    title: '그래도 돌려 보면? — *모의 운용* 4컷'
+    subtitle: 코스피 2015-02~2026-10 (실제 데이터 실행 결과)
+    panels:
+    - color: amber
+      scene: 🐣 📈 🎚️
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '예측이 평균보다 높으면 100%, 낮으면 60%로 *모의 운용*해 봤어요.'
+      - who: 🦊
+        side: right
+        text: '매수 후 보유랑 비교하면?'
+      caption: B 예측 지수 운용
+    - color: red
+      scene: 📉 😓 4️⃣
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '연 6.9% 대 9.6%… 12년 중 *4년*만 이겼어요.'
+      - who: 🦊
+        side: right
+        text: '2025년 큰 상승장에서 60%로 줄여 둔 달이 컸지.'
+      caption: 보유보다 낮은 수익
+    - color: teal
+      scene: 🛡️ 📊 🙂
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '예측 없이 *변동성*만 보고 줄이면 변동성이 25%에서 16.5%로 줄었어요.'
+      - who: 🦊
+        side: right
+        text: '수익은 조금 내주고 *흔들림*을 줄인 거야.'
+      caption: C 변동성 조절
+    - color: emerald
+      scene: 📝 🔁 ✅
+      sfx: 기록!
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '이번 결론은 *시장 타이밍 보류*. 결과를 기록하고 다음 신호로 가자.'
+      - who: 🐣
+        side: right
+        text: '실패도 다음 검증의 데이터네요!'
+      caption: 결론도 기록
+    note: 검증을 통과하지 못한 예측은 운용하지 않습니다 — *위험 관리*는 예측 없이도 할 수 있습니다
+
+  - file: p11-3-run-bars.png
+    kicker: 11-3 · 모의 운용과 결론
+    layout: chart
+    kind: bar
+    height: 430
+    title: 수익률·변동성·낙폭 *세 방법 비교*
+    subtitle: 코스피 2015-02~2026-10, 141개월, 단위 % (*실제 데이터*, 배당 제외·비용 0.3% 가정)
+    categories:
+    - 연수익률
+    - 연변동성
+    - 최대낙폭(MDD)
+    unit: '%'
+    series:
+    - name: A 매수 후 보유
+      data: [9.6, 25.0, -34.6]
+      color: slate
+    - name: B 예측 지수 운용
+      data: [6.9, 22.5, -35.0]
+      color: red
+    - name: C 변동성 조절
+      data: [6.7, 16.5, -31.5]
+      color: emerald
+    source: 'code/28_public_paper_run.py 실행 결과'
+    note: 예측 지수(B)는 수익도 낙폭도 개선하지 못했고, 변동성 조절(C)은 *흔들림*을 줄였습니다
