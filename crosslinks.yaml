@@ -47,3 +47,23 @@ pages:
       id: 496572
       chapter: '05'
       why: 개인 단위 금융 데이터를 분석에 쓸 때의 절차
+  10-1-alt-data:
+  - to:
+    - book: ontology
+      id: 496509
+      chapter: '08'
+      why: 기업·거래처·공시 관계를 온톨로지로 구조화하기
+    - book: ontology
+      id: 496427
+      chapter: '04'
+      why: 사업보고서 문장에서 거래처 관계를 트리플로 뽑기
+  10-3-improve-loop:
+  - to:
+    - book: ai
+      id: 496525
+      chapter: '04'
+      why: 실험 결과 표를 AI와 함께 분석하는 프롬프트
+    - book: ai
+      id: 496540
+      chapter: '08'
+      why: AI가 만든 코드·해석을 검증하는 체크리스트
