@@ -32,9 +32,9 @@
 | 11. 실전 연재: 공개 데이터로 시장 예측 검증하기 | 10장의 흐름을 한국은행 ECOS·지정학 위험 지수 같은 실제 공개 데이터에 적용해, 데이터 수집부터 표본 밖 검증·모의 운용까지 3편으로 따라갑니다. |
 | 90. 부록 | 코드 모음, 용어집, 참고자료를 모았습니다. |
 
-## 「AI 시대 데이터 실무 7부작」 시리즈
+## 「AI 시대 데이터 실무 8부작」 시리즈
 
-시리즈 전체 소개: [AI 시대 데이터 실무 7부작](https://wikidocs.net/wiki/9013/)
+시리즈 전체 소개: [AI 시대 데이터 실무 8부작](https://wikidocs.net/wiki/9013/)
 
 - [AI 300% 활용법](https://wikidocs.net/book/22293)
 - [가명정보 A to Z](https://wikidocs.net/book/22299)
@@ -42,6 +42,7 @@
 - [영화 속 AI 비서, 내 컴퓨터에 들이기](https://wikidocs.net/book/22536)
 - [말로 만드는 프로그램: 클로드 바이브코딩 시작 가이드](https://wikidocs.net/book/22595)
 - [깃허브 사용법 총정리: 기본 명령부터 Actions·Copilot·Codespaces까지](https://wikidocs.net/book/22610)
+- [클로드 스킬로 일 잘하기](https://wikidocs.net/book/22639)
 
 ## 저자
 
