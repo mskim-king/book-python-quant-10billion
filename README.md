@@ -43,7 +43,7 @@
 - [말로 만드는 프로그램: 클로드 바이브코딩 시작 가이드](https://wikidocs.net/book/22595)
 - [깃허브 사용법 총정리: 기본 명령부터 Actions·Copilot·Codespaces까지](https://wikidocs.net/book/22610)
 - [클로드 스킬로 일 잘하기](https://wikidocs.net/book/22639)
-- AI 에이전트에게 일 맡기기: 피클로 시작하는 안전한 첫걸음 (준비 중)
+- [AI 에이전트에게 일 맡기기: 피클로 시작하는 안전한 첫걸음](https://wikidocs.net/book/22700)
 
 ## 저자
 

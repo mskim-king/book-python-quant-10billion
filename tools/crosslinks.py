@@ -24,6 +24,7 @@ BOOKS = {  # key: (위키독스 책 번호, 책 이름)
     "pseudonym": (22299, "가명정보 A to Z"),
     "quant": (22336, "파이썬으로 시작하는 실전 퀀트 투자"),
     "ontology": (22298, "LLM × 온톨로지 무엇을 해야할까?"),
+    "pickle": (22700, "AI 에이전트에게 일 맡기기"),
 }
 START, END = "<!-- crosslinks:start -->", "<!-- crosslinks:end -->"
 ANCHORS = ("## 실무 체크포인트", "## 근거·출처", "## 관련 페이지")
