@@ -44,6 +44,7 @@
 - [깃허브 사용법 총정리: 기본 명령부터 Actions·Copilot·Codespaces까지](https://wikidocs.net/book/22610)
 - [클로드 스킬로 일 잘하기](https://wikidocs.net/book/22639)
 - [AI 에이전트에게 일 맡기기: 피클로 시작하는 안전한 첫걸음](https://wikidocs.net/book/22700)
+- [그림으로 배우는 SQL: 조인부터 빠른 쿼리, 오라클까지](https://wikidocs.net/book/22733)
 
 ## 저자
 
