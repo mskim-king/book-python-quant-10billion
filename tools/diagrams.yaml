@@ -3736,3 +3736,159 @@ diagrams:
       color: emerald
     source: 'code/28_public_paper_run.py 실행 결과'
     note: 예측 지수(B)는 수익도 낙폭도 개선하지 못했고, 변동성 조절(C)은 *흔들림*을 줄였습니다
+
+  # ───────────── 장 한눈에 보기 ─────────────
+
+  - file: p01-0-cards-map.png
+    kicker: 01 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*퀀트 기초*"
+    subtitle: "시작하기"
+    cards:
+      - { icon: "📈", title: "1. 퀀트 투자란", desc: "*규칙으로 분석*", ex: "개념", color: cyan }
+      - { icon: "➗", title: "2. 수익률 계산", desc: "*계산 방법*", ex: "코드", color: amber }
+      - { icon: "📉", title: "3. 위험 측정", desc: "*변동성·MDD·샤프지수*", ex: "숫자로 보기", color: emerald }
+      - { icon: "🐍", title: "4. 분석 환경", desc: "*파이썬 준비*", ex: "설치", color: violet }
+    note: "번호는 이 장의 쪽 순서입니다"
+
+  - file: p02-0-cards-map.png
+    kicker: 02 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*데이터 수집·정제*"
+    subtitle: "재료 준비"
+    cards:
+      - { icon: "🗺️", title: "1. 데이터 소스", desc: "*국내·해외*", ex: "출처 확인", color: cyan }
+      - { icon: "💹", title: "2. 주가 데이터", desc: "*수집 방법*", ex: "코드", color: amber }
+      - { icon: "📑", title: "3. 재무제표", desc: "*수집 방법*", ex: "코드", color: emerald }
+      - { icon: "🧹", title: "4. 정제", desc: "*결측치·수정주가·상장폐지*", ex: "처리", color: violet }
+      - { icon: "💾", title: "5. 저장과 관리", desc: "*파일로 보관*", ex: "관리", color: red }
+    note: "번호는 이 장의 쪽 순서입니다"
+
+  - file: p03-0-cards-map.png
+    kicker: 03 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*팩터 투자*"
+    subtitle: "기준으로 고르기"
+    cards:
+      - { icon: "🧩", title: "1. 팩터란", desc: "*종목을 가르는 기준*", ex: "개념", color: cyan }
+      - { icon: "💎", title: "2. 가치 팩터", desc: "*싼 정도*", ex: "계산", color: amber }
+      - { icon: "🚀", title: "3. 모멘텀 팩터", desc: "*최근 흐름*", ex: "계산", color: emerald }
+      - { icon: "⭐", title: "4. 퀄리티 팩터", desc: "*재무 건전성*", ex: "계산", color: violet }
+      - { icon: "🛡️", title: "5. 저변동성", desc: "*흔들림이 작은*", ex: "계산", color: red }
+      - { icon: "🧮", title: "6. 멀티팩터", desc: "*여러 기준 결합*", ex: "결합", color: cyan }
+    note: "번호는 이 장의 쪽 순서입니다"
+
+  - file: p04-0-cards-map.png
+    kicker: 04 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*전략*"
+    subtitle: "규칙 만들기"
+    cards:
+      - { icon: "➡️", title: "1. 추세추종", desc: "*흐름을 따름*", ex: "규칙", color: cyan }
+      - { icon: "↔️", title: "2. 평균회귀", desc: "*평균으로 돌아옴*", ex: "규칙", color: amber }
+      - { icon: "👫", title: "3. 페어 트레이딩", desc: "*짝을 이룬 종목*", ex: "규칙", color: emerald }
+      - { icon: "🥧", title: "4. 자산배분", desc: "*나눠 담기*", ex: "규칙", color: violet }
+    note: "번호는 이 장의 쪽 순서입니다"
+
+  - file: p05-0-cards-map.png
+    kicker: 05 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*백테스트와 편향*"
+    subtitle: "과거로 시험"
+    cards:
+      - { icon: "🏗️", title: "1. 간단한 엔진", desc: "*백테스트 만들기*", ex: "코드", color: cyan }
+      - { icon: "💸", title: "2. 거래비용·슬리피지", desc: "*현실 반영*", ex: "차이", color: amber }
+      - { icon: "🙈", title: "3. 생존·미래참조 편향", desc: "*착각 줄이기*", ex: "점검", color: emerald }
+      - { icon: "🎢", title: "4. 과최적화", desc: "*검증 방법*", ex: "표본 밖", color: violet }
+    note: "번호는 이 장의 쪽 순서입니다"
+
+  - file: p06-0-cards-map.png
+    kicker: 06 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*포트폴리오·리스크*"
+    subtitle: "관리"
+    cards:
+      - { icon: "⚖️", title: "1. 비중 결정", desc: "*최적화*", ex: "방법", color: cyan }
+      - { icon: "🔄", title: "2. 리밸런싱", desc: "*주기적 조정*", ex: "규칙", color: amber }
+      - { icon: "🧯", title: "3. 낙폭 관리", desc: "*포지션 사이징*", ex: "위험 관리", color: emerald }
+    note: "번호는 이 장의 쪽 순서입니다"
+
+  - file: p07-0-cards-map.png
+    kicker: 07 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*자동매매*"
+    subtitle: "시스템화"
+    cards:
+      - { icon: "🔌", title: "1. 증권사 API", desc: "*연결*", ex: "주의", color: cyan }
+      - { icon: "⏰", title: "2. 주문 스케줄링", desc: "*정해진 시각에*", ex: "자동화", color: amber }
+      - { icon: "👀", title: "3. 모니터링", desc: "*장애 대응*", ex: "점검", color: emerald }
+    note: "번호는 이 장의 쪽 순서입니다"
+
+  - file: p08-0-cards-map.png
+    kicker: 08 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*AI 퀀트*"
+    subtitle: "AI 활용"
+    cards:
+      - { icon: "💬", title: "1. 프롬프트로 코드", desc: "*전략 코드 만들기*", ex: "검토 필수", color: cyan }
+      - { icon: "📰", title: "2. 뉴스·공시 분석", desc: "*LLM 활용*", ex: "텍스트", color: amber }
+      - { icon: "🤖", title: "3. 머신러닝 팩터", desc: "*모델 활용*", ex: "검증", color: emerald }
+    note: "번호는 이 장의 쪽 순서입니다"
+
+  - file: p09-0-cards-map.png
+    kicker: 09 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*금융 지식그래프*"
+    subtitle: "관계로 보기"
+    cards:
+      - { icon: "🕸️", title: "1. 지식그래프 개요", desc: "*금융 데이터의 관계*", ex: "개념", color: cyan }
+      - { icon: "🚚", title: "2. 공급망 관계", desc: "*팩터 만들기*", ex: "활용", color: amber }
+    note: "번호는 이 장의 쪽 순서입니다"
+
+  - file: p10-0-cards-map.png
+    kicker: 10 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*예측 고도화*"
+    subtitle: "신호에서 주문까지"
+    cards:
+      - { icon: "🌐", title: "1. 외부 데이터 지도", desc: "*시점 맞추기*", ex: "미래참조 방지", color: cyan }
+      - { icon: "🔬", title: "2. 신호 검증", desc: "*IC·t값·분위수*", ex: "검증", color: amber }
+      - { icon: "🔁", title: "3. 성능 개선 루프", desc: "*워크포워드·빼 보기·기록*", ex: "반복", color: emerald }
+      - { icon: "📊", title: "4. 예측 지수", desc: "*만들기*", ex: "지표", color: violet }
+      - { icon: "📤", title: "5. 지수에서 주문까지", desc: "*연결*", ex: "흐름", color: red }
+      - { icon: "🧾", title: "6. 수익까지의 흐름", desc: "*사후 점검*", ex: "정리", color: cyan }
+    note: "번호는 이 장의 쪽 순서입니다"
+
+  - file: p11-0-cards-map.png
+    kicker: 11 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*실전 연재*"
+    subtitle: "공개 데이터로 검증"
+    cards:
+      - { icon: "📥", title: "1. 1편", desc: "*공개 데이터 받기*", ex: "시점 맞추기", color: cyan }
+      - { icon: "🧪", title: "2. 2편", desc: "*표본 밖 검증*", ex: "실제 데이터", color: amber }
+      - { icon: "🏁", title: "3. 3편", desc: "*모의 운용*", ex: "결론", color: emerald }
+    note: "번호는 이 장의 쪽 순서입니다"
+
+  - file: p90-0-cards-map.png
+    kicker: 90 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*찾아보는 쪽*"
+    subtitle: "부록"
+    cards:
+      - { icon: "💻", title: "1. 코드 모음 안내", desc: "*코드 위치*", ex: "사용법", color: cyan }
+      - { icon: "🔤", title: "2. 용어집", desc: "*쉬운 풀이*", ex: "찾아보기", color: amber }
+      - { icon: "📚", title: "3. 참고자료", desc: "*출처*", ex: "링크", color: emerald }
+    note: "번호는 이 장의 쪽 순서입니다"
